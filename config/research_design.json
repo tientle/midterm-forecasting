@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "fixed_on": "2026-12-01",
   "research_question": "Could a simple statistical model using state-level political and economic fundamentals have produced more accurate forecasts than prediction markets in the 2026 U.S. Senate elections?",
   "target": "Democratic Party nominee wins the eligible U.S. Senate general election",
@@ -17,12 +17,13 @@
   },
   "features": ["previous_presidential_margin", "democratic_incumbent_running", "republican_incumbent_running", "president_democrat", "is_midterm", "unemployment_rate_change"],
   "historically_validated_candidate_feature": "president_democrat_x_midterm",
-  "interaction_selection_status": "not_evaluated; historical validation only in a later authorized phase",
+  "interaction_selection_status": "evaluated on 2022–2024 validation; rejected because C worsened Brier against B in both cycles; final model B retains six approved predictors",
   "optional_feature": "pct_bachelors_degree",
   "education_included": false,
   "splits": {"train": [2010, 2012, 2014, 2016, 2018, 2020], "validation": [2022, 2024], "test": [2026]},
   "market_platform": "Polymarket",
   "primary_metric": "Brier score",
-  "model_training_authorized": false,
+  "model_training_authorized": true,
+  "test_evaluation_authorized": false,
   "website_development_authorized": false
 }

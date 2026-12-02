@@ -1,0 +1,12 @@
+state,reviewed_on,source_url,followup_status,action_or_remaining_issue
+AR,2026-12-01,https://www.sos.arkansas.gov/elections/research/election-results/,Pending final primary evidence,State index found; governor announcement available through mirror only with a third-party vote discrepancy; no target promoted
+CO,2026-12-01,https://ebs.publicnow.com/view/C532C4DE97D456728EB53BAA999CFA801808A2D1,Pending primary abstract,Certification reported in mirrored state announcement; direct mirror access denied and certified numeric abstract not recovered
+IL,2026-12-01,https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx,Pending statewide verification,Direct page returned 403; prior browser selector stopped at primary; no final target filled
+KY,2026-12-01,https://vrsws.sos.ky.gov/liveresults/?id=7,New official unofficial summary accessed,Summary updated Dec 1 says all results unofficial and shows Barr 784869 Booker 612357; full Statewide link timed out; complete-candidate total and final target remain blank
+NJ,2026-12-01,https://www.nj.gov/state/elections/election-information-2026.shtml,Pending statewide verification,State index still provides nomination and audit records without verified statewide Senate general total
+OR,2026-12-01,https://results.oregonvotes.gov/resultsSW.aspx?map=CTY&type=FED,Still explicitly unofficial,December 1 update retains unofficial banner and 1040 of 1318 precincts; no final target promoted
+RI,2026-12-01,https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection?cg=State+Questions,Dynamic content unreadable in followup,Earlier unofficial record retained; no final status inferred
+SC,2026-12-01,https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/,Certification verified,SEC announcement dated Nov 12 says certified Nov 11; official index links existing result feed; final label promoted with certification date
+TX,2026-12-01,https://goelect.txelections.civixapps.com/ivis-enr-ui/races,Followup access denied,403 on direct check; earlier official-source unofficial record retained
+VA,2026-12-01,https://enr.elections.virginia.gov/results/public/Virginia/elections/2026-November-General,Dynamic content unreadable in followup,Earlier unofficial record retained; no certification inferred
+WV,2026-12-01,https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary,JavaScript verification page,Followup could not read results; earlier unofficial record retained

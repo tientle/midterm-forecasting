@@ -16,7 +16,7 @@ previous_presidential_margin,float,feature,percentage points,100*(D-R)/(D+R) in 
 presidential_result_known_by,date,identifier or provenance or audit,ISO8601,Conservative January 20 availability bound; NOT a measured publication date
 president_democrat,integer,feature,0/1,Sitting Democratic president=1; Republican=0
 is_midterm,integer,feature,0/1,Midterm cycle=1; presidential cycle=0
-president_democrat_x_midterm,integer,candidate interaction,0/1,"Product of president_democrat and is_midterm; candidate, not yet selected"
+president_democrat_x_midterm,integer,candidate interaction,0/1,Product of president_democrat and is_midterm; historically evaluated and excluded from final Model B
 incumbent_name,string,identifier or provenance or audit,,incumbent name
 incumbent_party,string,identifier or provenance or audit,,incumbent party
 incumbent_bioguide,string,identifier or provenance or audit,,incumbent bioguide

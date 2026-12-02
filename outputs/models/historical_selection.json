@@ -1,0 +1,16 @@
+{
+  "selected_fundamentals": "B",
+  "B_minus_C_validation_brier": -0.00536504381857348,
+  "C_no_worse_in_both_cycles": false,
+  "selection_rule": {
+    "default": "B",
+    "retain_C_if": "C improves pooled validation Brier over B by at least 0.002 and does not worsen Brier in either 2022 or 2024",
+    "minimum_brier_improvement": 0.002,
+    "rationale": "A small, explicit complexity preference and a cycle-consistency check; not a significance threshold",
+    "secondary_metrics": "Log loss and accuracy are reported, not used to search for another winner"
+  },
+  "best_validation_model_overall": "B",
+  "validation_n": 59,
+  "test_outcomes_accessed": false,
+  "hyperparameter_search_performed": false
+}

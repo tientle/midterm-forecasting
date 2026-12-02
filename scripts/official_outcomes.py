@@ -62,9 +62,14 @@ def main():
         cs=[(name,{'DEM':'DEMOCRAT','REP':'REPUBLICAN'}.get(party,'OTHER'),int(votes))
             for name,party,votes in zip(contest['CH'],contest['P'],contest['V'])]
         # Portal canvass declarations are separate from numeric feed reporting flags.
-        status={'CO':'county_canvassed_portal_unofficial_certification_reported_in_mirror','IA':'official_certified','SC':'official_feed_certification_not_yet_verified'}[state]
-        cert={'CO':'','IA':'2026-11-24','SC':''}[state]
-        records.append(outcome(state,cs,meta_url(path),status,cert,contest['C']))
+        status={'CO':'county_canvassed_portal_unofficial_certification_reported_in_mirror','IA':'official_certified','SC':'official_certified'}[state]
+        cert={'CO':'','IA':'2026-11-24','SC':'2026-11-11'}[state]
+        locator=contest['C']
+        if state=='SC':
+            cert_text=BeautifulSoup((RAW/'official/sc_certification.html').read_bytes(),'html.parser').get_text(' ',strip=True)
+            assert 'November 11' in cert_text and '2026 Statewide General Election' in cert_text
+            locator+='; certification: https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/ (announcement Nov 12; certification Nov 11)'
+        records.append(outcome(state,cs,meta_url(path),status,cert,locator))
     path=RAW/'official/de.json'
     data=[r for r in json.loads(payload(path)) if r['Contest Title']=='U.S. Senator']
     cs=[(r['Candidate Name'],{'Democratic Party':'DEMOCRAT','Republican Party':'REPUBLICAN'}.get(r['Party Name'],'OTHER'),int(r['Total Votes'].replace(',',''))) for r in data]

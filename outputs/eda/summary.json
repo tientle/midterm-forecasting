@@ -1,0 +1,157 @@
+{
+  "n": 241,
+  "n_training": 182,
+  "n_validation": 59,
+  "democratic_wins": 117,
+  "by_cycle": [
+    {
+      "election_year": 2010,
+      "split": "train",
+      "n": 31,
+      "democratic_wins": 10,
+      "democratic_win_rate": 0.3225806451612903,
+      "wilson_lower": 0.18569230747313034,
+      "wilson_upper": 0.49859314440049185
+    },
+    {
+      "election_year": 2012,
+      "split": "train",
+      "n": 32,
+      "democratic_wins": 23,
+      "democratic_win_rate": 0.71875,
+      "wilson_lower": 0.546251630618882,
+      "wilson_upper": 0.8443559315435214
+    },
+    {
+      "election_year": 2014,
+      "split": "train",
+      "n": 29,
+      "democratic_wins": 11,
+      "democratic_win_rate": 0.3793103448275862,
+      "wilson_lower": 0.22687795730867344,
+      "wilson_upper": 0.5599777379071503
+    },
+    {
+      "election_year": 2016,
+      "split": "train",
+      "n": 31,
+      "democratic_wins": 11,
+      "democratic_win_rate": 0.3548387096774194,
+      "wilson_lower": 0.21116447741565816,
+      "wilson_upper": 0.530523619571851
+    },
+    {
+      "election_year": 2018,
+      "split": "train",
+      "n": 30,
+      "democratic_wins": 20,
+      "democratic_win_rate": 0.6666666666666666,
+      "wilson_lower": 0.48779725813830266,
+      "wilson_upper": 0.807697044731538
+    },
+    {
+      "election_year": 2020,
+      "split": "train",
+      "n": 29,
+      "democratic_wins": 12,
+      "democratic_win_rate": 0.41379310344827586,
+      "wilson_lower": 0.2551293527964552,
+      "wilson_upper": 0.5926247152148476
+    },
+    {
+      "election_year": 2022,
+      "split": "validation",
+      "n": 29,
+      "democratic_wins": 13,
+      "democratic_win_rate": 0.4482758620689655,
+      "wilson_lower": 0.2841291114874579,
+      "wilson_upper": 0.6245233293193238
+    },
+    {
+      "election_year": 2024,
+      "split": "validation",
+      "n": 30,
+      "democratic_wins": 17,
+      "democratic_win_rate": 0.5666666666666667,
+      "wilson_lower": 0.3919700954540873,
+      "wilson_upper": 0.7262276256938489
+    }
+  ],
+  "incumbency": [
+    {
+      "incumbency": "Democratic incumbent",
+      "n": 105,
+      "democratic_wins": 91,
+      "democratic_win_rate": 0.8666666666666667,
+      "wilson_lower": 0.7885632722139584,
+      "wilson_upper": 0.9188868203976901
+    },
+    {
+      "incumbency": "Neither major-party incumbent",
+      "n": 53,
+      "democratic_wins": 21,
+      "democratic_win_rate": 0.39622641509433965,
+      "wilson_lower": 0.27589211919038936,
+      "wilson_upper": 0.5305876421111926
+    },
+    {
+      "incumbency": "Republican incumbent",
+      "n": 83,
+      "democratic_wins": 5,
+      "democratic_win_rate": 0.060240963855421686,
+      "wilson_lower": 0.026003017602439858,
+      "wilson_upper": 0.13338603096414572
+    }
+  ],
+  "context": [
+    {
+      "president_democrat": 0,
+      "is_midterm": 0,
+      "n": 29,
+      "democratic_wins": 12,
+      "democratic_win_rate": 0.41379310344827586,
+      "wilson_lower": 0.2551293527964552,
+      "wilson_upper": 0.5926247152148476,
+      "national_cycles": 1
+    },
+    {
+      "president_democrat": 0,
+      "is_midterm": 1,
+      "n": 30,
+      "democratic_wins": 20,
+      "democratic_win_rate": 0.6666666666666666,
+      "wilson_lower": 0.48779725813830266,
+      "wilson_upper": 0.807697044731538,
+      "national_cycles": 1
+    },
+    {
+      "president_democrat": 1,
+      "is_midterm": 0,
+      "n": 93,
+      "democratic_wins": 51,
+      "democratic_win_rate": 0.5483870967741935,
+      "wilson_lower": 0.44733119871635174,
+      "wilson_upper": 0.6456040687720004,
+      "national_cycles": 3
+    },
+    {
+      "president_democrat": 1,
+      "is_midterm": 1,
+      "n": 89,
+      "democratic_wins": 34,
+      "democratic_win_rate": 0.38202247191011235,
+      "wilson_lower": 0.2879475721243411,
+      "wilson_upper": 0.4858607207099056,
+      "national_cycles": 3
+    }
+  ],
+  "previous_margin_quantiles": {
+    "0.0": -51.41063925830758,
+    "0.25": -18.179694648120115,
+    "0.5": 0.6381265330679873,
+    "0.75": 15.25659654124369,
+    "1.0": 45.98745175691083
+  },
+  "max_absolute_off_diagonal_correlation": 0.6368478662643459,
+  "test_data_used": false
+}

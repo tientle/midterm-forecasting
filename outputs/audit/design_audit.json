@@ -1,0 +1,64 @@
+{
+  "cohort_frozen": true,
+  "n_test": 27,
+  "counts": [
+    {
+      "election_year": 2010,
+      "inventoried": 37,
+      "excluded": 6,
+      "eligible": 31
+    },
+    {
+      "election_year": 2012,
+      "inventoried": 33,
+      "excluded": 1,
+      "eligible": 32
+    },
+    {
+      "election_year": 2014,
+      "inventoried": 36,
+      "excluded": 7,
+      "eligible": 29
+    },
+    {
+      "election_year": 2016,
+      "inventoried": 34,
+      "excluded": 3,
+      "eligible": 31
+    },
+    {
+      "election_year": 2018,
+      "inventoried": 35,
+      "excluded": 5,
+      "eligible": 30
+    },
+    {
+      "election_year": 2020,
+      "inventoried": 35,
+      "excluded": 6,
+      "eligible": 29
+    },
+    {
+      "election_year": 2022,
+      "inventoried": 35,
+      "excluded": 6,
+      "eligible": 29
+    },
+    {
+      "election_year": 2024,
+      "inventoried": 35,
+      "excluded": 5,
+      "eligible": 30
+    },
+    {
+      "election_year": 2026,
+      "inventoried": 35,
+      "excluded": 8,
+      "eligible": 27
+    }
+  ],
+  "eligibility_mismatches": 0,
+  "historical_timing_checks_passed": 241,
+  "point_in_time_limit": "Candidate/party term records are retrospective. Cutoff logic verified; independent archived publication of every candidacy is not established.",
+  "historical_correction": "LA-2010 restored before any model fitting: party-primary general election, FEC 2010 Senate PDF page 11. 2026 unchanged."
+}

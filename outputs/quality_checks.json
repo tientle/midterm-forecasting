@@ -21,11 +21,11 @@
     "no final label inferred from provisional count",
     "official major party candidates reconcile with modeled candidates",
     "both major party vote counts positive where observed",
-    "training and website remain disabled"
+    "website and 2026 scoring remain disabled"
   ],
-  "rows": 267,
+  "rows": 268,
   "by_split": {
-    "train": 181,
+    "train": 182,
     "validation": 59,
     "test": 27
   },
@@ -38,11 +38,9 @@
     "NJ",
     "OR",
     "RI",
-    "SC",
     "TX",
     "VA",
     "WV"
   ],
-  "model_trained": false,
   "website_started": false
 }

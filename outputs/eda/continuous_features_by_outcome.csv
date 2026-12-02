@@ -1,0 +1,3 @@
+democratic_win,previous_presidential_margin_size,previous_presidential_margin_mean,previous_presidential_margin_median,previous_presidential_margin_min,previous_presidential_margin_max,unemployment_rate_change_size,unemployment_rate_change_mean,unemployment_rate_change_median,unemployment_rate_change_min,unemployment_rate_change_max
+0,124,-16.49254864606336,-16.61841341509347,-51.41063925830758,17.659049966815207,124,0.020161290322580645,-0.15000000000000002,-1.9,4.8
+1,117,14.655332422739223,15.25659654124369,-44.32210450259155,45.98745175691083,117,0.03589743589743588,-0.4,-2.5,7.0

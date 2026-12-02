@@ -1,12 +1,12 @@
 {
-  "rows": 267,
+  "rows": 268,
   "by_split": {
-    "train": 181,
+    "train": 182,
     "validation": 59,
     "test": 27
   },
   "by_year": {
-    "2010": 30,
+    "2010": 31,
     "2012": 32,
     "2014": 29,
     "2016": 31,
@@ -16,10 +16,10 @@
     "2024": 30,
     "2026": 27
   },
-  "feature_complete": 267,
-  "matched_test_ready": 16,
+  "feature_complete": 268,
+  "matched_test_ready": 17,
   "test_official_sources_checked": 24,
-  "test_final_outcomes": 16,
+  "test_final_outcomes": 17,
   "test_outcomes_pending": [
     "AR",
     "CO",
@@ -28,7 +28,6 @@
     "NJ",
     "OR",
     "RI",
-    "SC",
     "TX",
     "VA",
     "WV"
@@ -78,32 +77,32 @@
     "unemployment_vintage": 0,
     "democratic_votes": 3,
     "republican_votes": 3,
-    "democratic_win": 11,
+    "democratic_win": 10,
     "winner": 3,
     "result_status": 0,
     "result_source": 3,
-    "market_id": 240,
-    "market_probability": 240,
-    "market_timestamp": 240,
-    "market_token_id": 240,
-    "market_match_status": 240,
-    "market_price_type": 240,
-    "missing_core_features": 267,
+    "market_id": 241,
+    "market_probability": 241,
+    "market_timestamp": 241,
+    "market_token_id": 241,
+    "market_match_status": 241,
+    "market_price_type": 241,
+    "missing_core_features": 268,
     "feature_complete": 0,
     "official_source_checked": 0,
     "outcome_final_verified": 0,
     "matched_test_ready": 0,
-    "outcome_crosscheck_source": 262,
-    "source_locator": 238,
+    "outcome_crosscheck_source": 263,
+    "source_locator": 239,
     "certification_date": 263,
-    "provisional_democratic_win": 243
+    "provisional_democratic_win": 244
   },
-  "excluded_races": 48,
+  "excluded_races": 47,
   "exclusion_reasons": {
     "special_election": 17,
     "general_runoff_system": 7,
-    "jungle_general_system": 5,
     "requires_one_nominee_each_major_party": 20,
+    "jungle_general_system": 4,
     "ranked_choice_system": 6
   }
 }

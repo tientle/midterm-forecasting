@@ -1188,6 +1188,26 @@
     "cache_hash_matches": true
   },
   {
+    "url": "https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/",
+    "final_url": "https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/",
+    "retrieved_at": "2026-12-02T03:40:46.166509+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 59242,
+    "sha256": "1501ad4ebfbabb2d9cd51386959cf76fb753ea697189633445d17d247fa2586e",
+    "local_path": "data/raw/official/sc_certification.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://scvotes.gov/elections-statistics/election-results/",
+    "final_url": "https://scvotes.gov/elections-statistics/election-results/",
+    "retrieved_at": "2026-12-02T03:40:46.190167+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 91810,
+    "sha256": "4684bad82e1de242dbca1d91792f7eddeb9a3d81ee1f94323a4466b765dd6e1b",
+    "local_path": "data/raw/official/sc_results_index.html",
+    "cache_hash_matches": true
+  },
+  {
     "url": "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json",
     "final_url": "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json",
     "retrieved_at": "2026-12-02T03:08:34.371532+00:00",

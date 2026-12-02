@@ -1,0 +1,4 @@
+# Preserve exact CSV bytes used in frozen input hashes; CRLF is valid CSV.
+*.csv -text whitespace=cr-at-eol
+# Keep the portable frozen specification stable on checkout.
+*.json text eol=lf

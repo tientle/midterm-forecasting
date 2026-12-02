@@ -13,6 +13,7 @@ ID-2010-C3-regular,0,,MIKE CRAPO,MEDSL official-source compilation,https://doi.o
 IN-2010-C3-regular,0,,DAN COATS,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
 KS-2010-C3-regular,0,,JERRY MORAN,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
 KY-2010-C3-regular,0,,RAND PAUL,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
+LA-2010-C3-regular,0,,DAVID VITTER,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
 MD-2010-C3-regular,1,,BARBARA MIKULSKI,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
 MO-2010-C3-regular,0,,ROY BLUNT,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
 NC-2010-C3-regular,0,,RICHARD BURR,MEDSL official-source compilation,https://doi.org/10.7910/DVN/PEJ5QU,,,1
@@ -260,7 +261,7 @@ NM-2026-C2-regular,1,1,Ben R Lujan,official_results_date_not_verified,https://el
 OK-2026-C2-regular,0,0,Kevin Hern,official_results_date_not_verified,https://results.okelections.gov/OKER/?elecDate=20261103,,"Browser: November 3 2026, Official Results, 1984/1984 precincts",1
 OR-2026-C2-regular,,1,Jeff Merkley,unofficial_certification_scheduled_2026-12-10,https://results.oregonvotes.gov/resultsSW.aspx?map=CTY&type=FED,,Federal: United States/US Senator,0
 RI-2026-C2-regular,,1,John F. Reed,unofficial,https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection?cg=State+Questions,,Senator in Congress; preserved official_followup_RI.txt,0
-SC-2026-C2-regular,,1,DEM Annie Andrews,official_feed_certification_not_yet_verified,https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json,,U.S.  Senate,0
+SC-2026-C2-regular,1,1,DEM Annie Andrews,official_certified,https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json,2026-11-11,U.S.  Senate; certification: https://scvotes.gov/state-election-commission-certifies-2026-statewide-general-election/ (announcement Nov 12; certification Nov 11),1
 TN-2026-C2-regular,0,0,Bill Hagerty,official_state_summary_date_not_verified,https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf,,"PDF page 2 of 16, dated December 1 2026; write-in line 11 has 1 vote, total 2068022",1
 TX-2026-C2-regular,,1,James Talarico,unofficial,https://goelect.txelections.civixapps.com/ivis-enr-ui/races,,"Browser: selected 2026 November General, updated Nov 4, 254/254 counties",0
 VA-2026-C2-regular,,1,Mark R. Warner,unofficial,https://enr.elections.virginia.gov/results/public/Virginia/elections/2026-November-General,,"Browser: updated Nov 25 2026, 133/133 localities",0

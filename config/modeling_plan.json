@@ -1,0 +1,29 @@
+{
+  "checkpoint_commit": "b17ff22",
+  "plan_stage": "specified before the first model fit or validation-score calculation",
+  "target": "democratic_win",
+  "model_A": "Unpenalized logistic regression on previous_presidential_margin only; supersedes the earlier proposed unfitted vote-share proxy",
+  "model_B": "L2 logistic regression on all six approved predictors",
+  "model_C": "Model B plus president_democrat_x_midterm, preserving both constituent main effects",
+  "regularization_C": 1.0,
+  "hyperparameter_search": "none; one fixed regularization strength for B and C",
+  "solver": "lbfgs",
+  "max_iter": 5000,
+  "tol": 1e-10,
+  "class_weight": null,
+  "threshold": 0.5,
+  "continuous_standardization": ["previous_presidential_margin", "unemployment_rate_change"],
+  "binary_standardization": false,
+  "preprocessor_fit_years": [2010, 2012, 2014, 2016, 2018, 2020],
+  "final_refit": "Refit selected fundamentals and Model A coefficients on 2010–2024; retain scaling fit exclusively on 2010–2020",
+  "fundamentals_selection": {
+    "default": "B",
+    "retain_C_if": "C improves pooled validation Brier over B by at least 0.002 and does not worsen Brier in either 2022 or 2024",
+    "minimum_brier_improvement": 0.002,
+    "rationale": "A small, explicit complexity preference and a cycle-consistency check; not a significance threshold",
+    "secondary_metrics": "Log loss and accuracy are reported, not used to search for another winner"
+  },
+  "final_model_freeze_before_test_predictions": true,
+  "test_scoring_enabled": false,
+  "website_enabled": false
+}

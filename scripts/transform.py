@@ -57,7 +57,7 @@ def structural_exclusions(state, year, special):
         reasons.append('special_election')
     if state == 'GA':
         reasons.append('general_runoff_system')
-    if state == 'LA' and year <= 2024:
+    if state == 'LA' and 2011 <= year <= 2024:
         reasons.append('jungle_general_system')
     if (state == 'ME' and year >= 2018) or (state == 'AK' and year >= 2022):
         reasons.append('ranked_choice_system')

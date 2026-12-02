@@ -1,0 +1,137 @@
+{
+  "status": "frozen_before_generating_2026_probabilities",
+  "selected_fundamentals": "B",
+  "models": {
+    "A": {
+      "features": [
+        "previous_presidential_margin"
+      ],
+      "raw_intercept": -0.053144555400942484,
+      "raw_coefficients": {
+        "previous_presidential_margin": 0.14922367701567193
+      },
+      "training_sample_size": 241,
+      "coefficient_fit_years": [
+        2010,
+        2012,
+        2014,
+        2016,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "scaler_fit_sample_size": 182,
+      "scaler_fit_years": [
+        2010,
+        2012,
+        2014,
+        2016,
+        2018,
+        2020
+      ],
+      "scaler_means": {
+        "previous_presidential_margin": -1.7249854235807252
+      },
+      "scaler_scales": {
+        "previous_presidential_margin": 21.031004398368502
+      },
+      "optimization_iterations": 10,
+      "regularization_C": "unpenalized"
+    },
+    "B": {
+      "features": [
+        "previous_presidential_margin",
+        "democratic_incumbent_running",
+        "republican_incumbent_running",
+        "president_democrat",
+        "is_midterm",
+        "unemployment_rate_change"
+      ],
+      "raw_intercept": 1.40867716042206,
+      "raw_coefficients": {
+        "previous_presidential_margin": 0.1191484344580418,
+        "democratic_incumbent_running": 1.5980711042519729,
+        "republican_incumbent_running": -1.6034037079071943,
+        "president_democrat": -1.5682805113018785,
+        "is_midterm": -1.0141907321382189,
+        "unemployment_rate_change": -0.18714879403702206
+      },
+      "training_sample_size": 241,
+      "coefficient_fit_years": [
+        2010,
+        2012,
+        2014,
+        2016,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "scaler_fit_sample_size": 182,
+      "scaler_fit_years": [
+        2010,
+        2012,
+        2014,
+        2016,
+        2018,
+        2020
+      ],
+      "scaler_means": {
+        "previous_presidential_margin": -1.7249854235807252,
+        "unemployment_rate_change": 0.15604395604395607
+      },
+      "scaler_scales": {
+        "previous_presidential_margin": 21.031004398368502,
+        "unemployment_rate_change": 1.6375208272282606
+      },
+      "optimization_iterations": 20,
+      "regularization_C": 1.0
+    }
+  },
+  "plan": {
+    "checkpoint_commit": "b17ff22",
+    "plan_stage": "specified before the first model fit or validation-score calculation",
+    "target": "democratic_win",
+    "model_A": "Unpenalized logistic regression on previous_presidential_margin only; supersedes the earlier proposed unfitted vote-share proxy",
+    "model_B": "L2 logistic regression on all six approved predictors",
+    "model_C": "Model B plus president_democrat_x_midterm, preserving both constituent main effects",
+    "regularization_C": 1.0,
+    "hyperparameter_search": "none; one fixed regularization strength for B and C",
+    "solver": "lbfgs",
+    "max_iter": 5000,
+    "tol": 1e-10,
+    "class_weight": null,
+    "threshold": 0.5,
+    "continuous_standardization": [
+      "previous_presidential_margin",
+      "unemployment_rate_change"
+    ],
+    "binary_standardization": false,
+    "preprocessor_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "final_refit": "Refit selected fundamentals and Model A coefficients on 2010\u20132024; retain scaling fit exclusively on 2010\u20132020",
+    "fundamentals_selection": {
+      "default": "B",
+      "retain_C_if": "C improves pooled validation Brier over B by at least 0.002 and does not worsen Brier in either 2022 or 2024",
+      "minimum_brier_improvement": 0.002,
+      "rationale": "A small, explicit complexity preference and a cycle-consistency check; not a significance threshold",
+      "secondary_metrics": "Log loss and accuracy are reported, not used to search for another winner"
+    },
+    "final_model_freeze_before_test_predictions": true,
+    "test_scoring_enabled": false,
+    "website_enabled": false
+  },
+  "historical_data_sha256": "011f2b17823348297e44151376aa6c49dcc59763c5359df6891cf60cd9e98b0e",
+  "test_cohort_sha256": "2ca0b050ad37a6e166d2037eb6e6200ae459142b76a26be6b702298bf8ae316f",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "selection_used_2026_outcomes": false,
+  "2026_metrics_calculated": false
+}

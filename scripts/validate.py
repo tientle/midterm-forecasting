@@ -48,10 +48,10 @@ def main():
     check('official major party candidates reconcile with modeled candidates',all(
         all(len(set(normalize(aliases.get((r['state'],r[k]),r[k])).split()) & set(normalize(official[r['state']][k]).split()))>=2 for k in ['democratic_candidate','republican_candidate']) for r in test if r['state'] in official))
     check('both major party vote counts positive where observed',all(int(r['democratic_votes'])>0 and int(r['republican_votes'])>0 for r in rows if r['democratic_votes']!=''))
-    check('training and website remain disabled',not DESIGN['model_training_authorized'] and not DESIGN['website_development_authorized'])
+    check('website and 2026 scoring remain disabled',not DESIGN['website_development_authorized'] and not DESIGN.get('test_evaluation_authorized',False))
     pending=[r['state'] for r in test if r['outcome_final_verified']=='0']
     result={'checks_passed':len(checks),'checks':checks,'rows':len(rows),'by_split':dict(Counter(r['split'] for r in rows)),
-            'final_test_complete':not pending,'pending_final_test_states':pending,'model_trained':False,'website_started':False}
+            'final_test_complete':not pending,'pending_final_test_states':pending,'website_started':False}
     (ROOT/'outputs/quality_checks.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))
     if args.require_final_test and pending: raise SystemExit(2)

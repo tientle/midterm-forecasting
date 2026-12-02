@@ -1,0 +1,133 @@
+{
+  "A": {
+    "features": [
+      "previous_presidential_margin"
+    ],
+    "raw_intercept": -0.07053305937200002,
+    "raw_coefficients": {
+      "previous_presidential_margin": 0.1296984898411399
+    },
+    "training_sample_size": 182,
+    "coefficient_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "scaler_fit_sample_size": 182,
+    "scaler_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "scaler_means": {
+      "previous_presidential_margin": -1.7249854235807252
+    },
+    "scaler_scales": {
+      "previous_presidential_margin": 21.031004398368502
+    },
+    "optimization_iterations": 10,
+    "regularization_C": "unpenalized"
+  },
+  "B": {
+    "features": [
+      "previous_presidential_margin",
+      "democratic_incumbent_running",
+      "republican_incumbent_running",
+      "president_democrat",
+      "is_midterm",
+      "unemployment_rate_change"
+    ],
+    "raw_intercept": 1.1256418732756153,
+    "raw_coefficients": {
+      "previous_presidential_margin": 0.10599714208462778,
+      "democratic_incumbent_running": 1.7865485920302941,
+      "republican_incumbent_running": -1.3900559542447983,
+      "president_democrat": -1.386755095557485,
+      "is_midterm": -1.0999008545562168,
+      "unemployment_rate_change": -0.1198677267258151
+    },
+    "training_sample_size": 182,
+    "coefficient_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "scaler_fit_sample_size": 182,
+    "scaler_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "scaler_means": {
+      "previous_presidential_margin": -1.7249854235807252,
+      "unemployment_rate_change": 0.15604395604395607
+    },
+    "scaler_scales": {
+      "previous_presidential_margin": 21.031004398368502,
+      "unemployment_rate_change": 1.6375208272282606
+    },
+    "optimization_iterations": 20,
+    "regularization_C": 1.0
+  },
+  "C": {
+    "features": [
+      "previous_presidential_margin",
+      "democratic_incumbent_running",
+      "republican_incumbent_running",
+      "president_democrat",
+      "is_midterm",
+      "unemployment_rate_change",
+      "president_democrat_x_midterm"
+    ],
+    "raw_intercept": 0.7668081929650015,
+    "raw_coefficients": {
+      "previous_presidential_margin": 0.11021567737139296,
+      "democratic_incumbent_running": 1.7886423078770586,
+      "republican_incumbent_running": -1.4694051529335168,
+      "president_democrat": -0.7701218672893998,
+      "is_midterm": -0.304814623231636,
+      "unemployment_rate_change": -0.033029175899173424,
+      "president_democrat_x_midterm": -1.3546074432248418
+    },
+    "training_sample_size": 182,
+    "coefficient_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "scaler_fit_sample_size": 182,
+    "scaler_fit_years": [
+      2010,
+      2012,
+      2014,
+      2016,
+      2018,
+      2020
+    ],
+    "scaler_means": {
+      "previous_presidential_margin": -1.7249854235807252,
+      "unemployment_rate_change": 0.15604395604395607
+    },
+    "scaler_scales": {
+      "previous_presidential_margin": 21.031004398368502,
+      "unemployment_rate_change": 1.6375208272282606
+    },
+    "optimization_iterations": 23,
+    "regularization_C": 1.0
+  }
+}
