@@ -1,0 +1,282 @@
+
+/* ========================================
+   Scrollytelling layout
+======================================== */
+
+.scrolly {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 48px;
+    max-width: 1150px;
+    margin: 100px auto;
+    align-items: start;
+}
+
+.sticky-graphic {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+#opening-graphic,
+#race-story-graphic {
+    width: 100%;
+}
+
+.sticky-graphic svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.scroll-steps {
+    position: relative;
+    z-index: 2;
+    padding-bottom: 15vh;
+}
+
+.scroll-step {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    opacity: 0.3;
+    transition: opacity 350ms ease;
+}
+
+.scroll-step.is-active {
+    opacity: 1;
+}
+
+.step-content {
+    max-width: 380px;
+    padding: 24px 0;
+    font-size: 21px;
+    line-height: 1.65;
+}
+
+.step-content p {
+    margin: 0 0 18px;
+}
+
+.step-content strong {
+    font-weight: 650;
+}
+
+
+/* ========================================
+   Narrative color references
+======================================== */
+
+.model-text {
+    color: #527fa8;
+    font-weight: 600;
+}
+
+.market-text {
+    color: #287d70;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   Opening visualization
+======================================== */
+
+.story-number {
+    font-family: "DM Sans", sans-serif;
+    font-size: 94px;
+    font-weight: 700;
+    letter-spacing: -5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.story-label {
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    fill: #252525;
+}
+
+.story-caption {
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    fill: #686868;
+}
+
+.seat-dot {
+    stroke: #faf9f6;
+    stroke-width: 2;
+}
+
+
+/* ========================================
+   Large statistical callouts
+======================================== */
+
+.stat-callout {
+    max-width: 680px;
+    margin: 90px auto;
+    text-align: center;
+}
+
+.big-stat {
+    display: block;
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(80px, 15vw, 150px);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.07em;
+    font-variant-numeric: tabular-nums;
+}
+
+.stat-callout p {
+    max-width: 430px;
+    margin: 20px auto 0;
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   Race story visualization
+======================================== */
+
+.story-state-label {
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    fill: #252525;
+}
+
+.story-probability {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.story-axis text {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    fill: #686868;
+}
+
+.story-axis path,
+.story-axis line {
+    stroke: #d9d7d2;
+}
+
+.story-legend {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    fill: #252525;
+}
+
+.story-outcome {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.interaction-hint {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    color: #686868;
+}
+
+
+/* ========================================
+   Compact predictor list
+======================================== */
+
+.feature-list {
+    list-style: disc;
+    padding-left: 24px;
+    margin: 24px 0 32px;
+    font-family: inherit;
+}
+
+.feature-list li {
+    padding: 4px 0 4px 6px;
+    border: none;
+    font-size: inherit;
+    line-height: 1.6;
+}
+
+.feature-list li::marker {
+    color: #527fa8;
+}
+
+
+/* ========================================
+   Tablet and mobile layout
+======================================== */
+
+@media (max-width: 800px) {
+
+    .scrolly {
+        display: block;
+        margin: 60px auto;
+    }
+
+    .sticky-graphic {
+        height: 48vh;
+        min-height: 220px;
+        top: 0;
+        background: #faf9f6;
+        z-index: 3;
+    }
+
+    .sticky-graphic svg {
+        max-height: 100%;
+    }
+
+    .scroll-steps {
+        padding-bottom: 0;
+    }
+
+    .scroll-step {
+        min-height: 65vh;
+        align-items: center;
+        justify-content: center;
+        opacity: 1;
+    }
+
+    .step-content {
+        max-width: 420px;
+        font-size: 18px;
+        padding: 24px 8px;
+    }
+
+    .stat-callout {
+        margin: 60px auto;
+    }
+
+    .stat-callout p {
+        font-size: 18px;
+    }
+}
+
+
+/* ========================================
+   Reduced-motion accessibility
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .scroll-step {
+        transition: none;
+        opacity: 1;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+    }
+}

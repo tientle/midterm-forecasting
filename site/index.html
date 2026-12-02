@@ -1,0 +1,607 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        What Did Prediction Markets See That a Statistical Model Missed?
+    </title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/scrolly.css">
+
+    <!-- Visualization and scrollytelling libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/scrollama.min.js"></script>
+</head>
+
+<body>
+
+<main>
+
+    <header class="intro">
+        <h1>
+            What Did Prediction Markets See That a Statistical Model Missed?
+        </h1>
+
+        <p class="lede">
+            Elections are notoriously difficult to predict.
+            But how much can past voting patterns, political
+            conditions and economic indicators tell us about
+            the next election?
+        </p>
+
+        <p class="lede">
+            Using more than a decade of U.S. Senate election
+            data, I built a statistical model to reconstruct
+            forecasts for the 2026 midterms and compared its
+            predictions with those of Polymarket.
+        </p>
+
+        <p class="lede">
+            Could a model trained on historical data outperform
+            a market shaped by the collective judgment of its
+            participants?
+        </p>
+    </header>
+
+
+    <!-- =====================================
+         Opening scroll-driven visualization
+    ====================================== -->
+
+    <section id="opening-scrolly" class="scrolly">
+
+        <div class="sticky-graphic">
+
+            <div id="opening-graphic"></div>
+
+        </div>
+
+        <div class="scroll-steps">
+
+            <div class="scroll-step" data-step="0">
+                <div class="step-content">
+                    <p>
+                        Let's start with the
+                        <strong>27 Senate races</strong>
+                        included in this analysis.
+                    </p>
+
+                    <p>
+                        Each circle represents one race.
+                    </p>
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="1">
+                <div class="step-content">
+                    <p>
+                        Based on historical voting patterns,
+                        political conditions and economic data,
+                        the
+                        <span class="model-text">
+                            statistical model
+                        </span>
+                        expected approximately
+                        <strong data-stat="model-wins">...</strong>
+                        Democratic victories.
+                    </p>
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="2">
+                <div class="step-content">
+                    <p>
+                        <span class="market-text">Polymarket</span>
+                        was more optimistic about Democrats'
+                        chances, expecting
+                        <strong data-stat="market-wins">...</strong>
+                        victories.
+                    </p>
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="3">
+                <div class="step-content">
+                    <p>
+                        Democrats ultimately won
+                        <strong data-stat="actual-wins">...</strong>
+                        of the races in the study.
+                    </p>
+
+                    <p>
+                        Both approaches underestimated their
+                        performance, but the market came closer.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         Forecasting approaches
+    ====================================== -->
+
+    <section>
+
+        <div class="prose">
+            <h2>Three ways to predict an election</h2>
+
+            <p>
+                To understand how much historical information
+                could tell us about the 2026 midterms, I
+                compared three forecasting approaches.
+            </p>
+
+            <p>
+                The simplest was a historical voting model,
+                which relied on how each state voted in the
+                previous presidential election.
+            </p>
+
+            <p>
+                The second incorporated additional political
+                and economic information. The third used
+                probabilities implied by Polymarket prices
+                seven days before Election Day.
+            </p>
+        </div>
+
+        <figure>
+            <div id="expected-wins" class="chart"></div>
+
+            <figcaption>
+                Expected Democratic victories are calculated
+                by summing the predicted probabilities across
+                all 27 races.
+            </figcaption>
+        </figure>
+
+    </section>
+
+
+    <!-- =====================================
+         Model explanation
+    ====================================== -->
+
+    <section class="prose">
+
+        <h2>What goes into an election forecast?</h2>
+
+        <p>
+            Past voting patterns are a useful starting point,
+            but elections are shaped by more than a state's
+            political history.
+        </p>
+
+        <p>
+            Incumbents may have advantages over challengers.
+            The party controlling the White House may face
+            different electoral conditions during midterms.
+            Economic conditions may also influence voters'
+            decisions.
+        </p>
+
+        <p>
+            To account for these factors, I developed a
+            logistic regression model using six predictors:
+        </p>
+
+        <ul class="feature-list">
+            <li>Previous presidential voting margin</li>
+            <li>Whether a Democratic incumbent was running</li>
+            <li>Whether a Republican incumbent was running</li>
+            <li>Political party of the sitting president</li>
+            <li>Whether it was a midterm election</li>
+            <li>Year-over-year change in state unemployment</li>
+        </ul>
+
+        <p>
+            This approach, often called a fundamentals model,
+            uses measurable political and economic conditions
+            to estimate election outcomes.
+        </p>
+
+        <p>
+            The model was developed and evaluated using
+            historical elections from 2010 through 2024,
+            before being applied to the 2026 races.
+        </p>
+
+    </section>
+
+
+    <!-- =====================================
+         Model performance
+    ====================================== -->
+
+    <section>
+
+        <div class="prose">
+
+            <h2>Getting the winner right isn't enough</h2>
+
+            <p>
+                A forecast that gives a candidate a 51%
+                chance of winning is very different from
+                one that gives the same candidate a 99%
+                chance.
+            </p>
+
+            <p>
+                Both predict the same winner, but they
+                express very different levels of certainty.
+            </p>
+
+            <p>
+                To evaluate the quality of these probability
+                estimates, I used the Brier score, which
+                measures the squared difference between a
+                predicted probability and the observed outcome.
+                Lower scores indicate better forecasts.
+            </p>
+
+        </div>
+
+        <figure>
+
+            <div id="brier-comparison" class="chart"></div>
+
+            <figcaption>
+                Forecasting performance across the 27
+                Senate races included in the analysis.
+            </figcaption>
+
+        </figure>
+
+        <div class="stat-callout">
+
+            <span class="big-stat market-text"
+                  data-stat="brier-reduction">...</span>
+
+            <p>
+                lower Brier score for Polymarket compared
+                with the political and economic model.
+            </p>
+
+        </div>
+
+        <div class="prose">
+
+            <p>
+                Adding political and economic information
+                improved upon the historical voting model.
+                But it was still not enough to outperform
+                the prediction market.
+            </p>
+
+            <p>
+                To understand why, we need to look more
+                closely at individual races.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         State-level scroll-driven story
+    ====================================== -->
+
+    <section class="prose">
+
+        <h2>Where the forecasts diverged</h2>
+
+        <p>
+            The differences between the statistical model
+            and Polymarket were especially revealing in
+            several states where Democrats ultimately won.
+        </p>
+
+    </section>
+
+
+    <section id="race-scrolly" class="scrolly race-scrolly">
+
+        <div class="sticky-graphic">
+
+            <div id="race-story-graphic"></div>
+
+        </div>
+
+        <div class="scroll-steps">
+
+            <div class="scroll-step" data-step="0">
+                <div class="step-content">
+
+                    <p>
+                        Consider four states:
+                        Kansas, Texas, Iowa and North Carolina.
+                    </p>
+
+                    <p>
+                        The blue dots represent the
+                        <span class="model-text">
+                            political and economic model's
+                        </span>
+                        estimated probabilities of a
+                        Democratic victory.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="1">
+                <div class="step-content">
+
+                    <p>
+                        In <strong>Kansas</strong>, the model
+                        gave Democrats just a
+                        <strong data-race="KS"
+                                data-field="fundamentals_probability">
+                        </strong>
+                        chance of winning.
+                    </p>
+
+                    <p>
+                        Polymarket was more optimistic,
+                        assigning a probability of
+                        <strong data-race="KS"
+                                data-field="market_probability">
+                        </strong>.
+                    </p>
+
+                    <p>
+                        Neither approach favored the Democrat,
+                        but the market was less certain of a
+                        Republican victory.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="2">
+                <div class="step-content">
+
+                    <p>
+                        In <strong>Texas</strong>, the two
+                        approaches disagreed on which party
+                        was more likely to win.
+                    </p>
+
+                    <p>
+                        The model estimated a
+                        <strong data-race="TX"
+                                data-field="fundamentals_probability">
+                        </strong>
+                        chance of a Democratic victory.
+                        Polymarket estimated
+                        <strong data-race="TX"
+                                data-field="market_probability">
+                        </strong>.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="3">
+                <div class="step-content">
+
+                    <p>
+                        In <strong>North Carolina</strong>,
+                        both approaches favored Democrats.
+                    </p>
+
+                    <p>
+                        But Polymarket was considerably
+                        more confident than the statistical
+                        model.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="scroll-step" data-step="4">
+                <div class="step-content">
+
+                    <p>
+                        Democrats won all four of these races.
+                    </p>
+
+                    <p>
+                        In each case, Polymarket assigned a
+                        higher probability to the eventual
+                        outcome.
+                    </p>
+
+                    <p>
+                        These differences help explain why
+                        the market performed better overall.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         Full interactive dataset
+    ====================================== -->
+
+    <section>
+
+        <div class="prose">
+
+            <h2>Explore every race</h2>
+
+            <p>
+                The four examples above tell only part of
+                the story. Across the full set of races,
+                the forecasts sometimes agreed closely and
+                sometimes diverged considerably.
+            </p>
+
+            <p class="interaction-hint">
+                Hover over or tap a state to explore its
+                forecasts and recorded outcome.
+            </p>
+
+        </div>
+
+        <figure class="wide">
+
+            <div id="state-comparison" class="chart"></div>
+
+            <figcaption>
+                Forecasts are expressed as probabilities of
+                a Democratic victory. States are ordered by
+                their Polymarket probability.
+            </figcaption>
+
+        </figure>
+
+    </section>
+
+
+    <!-- =====================================
+         Error contributions
+    ====================================== -->
+
+    <section>
+
+        <div class="prose">
+
+            <h2>Not all forecasting errors are equal</h2>
+
+            <p>
+                A handful of races contributed substantially
+                to the difference in forecasting performance.
+            </p>
+
+            <p>
+                The chart below shows how much better or
+                worse Polymarket performed relative to the
+                political and economic model in each state.
+            </p>
+
+        </div>
+
+        <figure class="wide">
+
+            <div id="error-contributions" class="chart"></div>
+
+            <figcaption>
+                Positive values indicate a smaller squared
+                probability error for Polymarket. Negative
+                values favor the statistical model.
+            </figcaption>
+
+        </figure>
+
+    </section>
+
+
+    <!-- =====================================
+         Conclusion
+    ====================================== -->
+
+    <section class="prose">
+
+        <h2>What can markets tell us that history can't?</h2>
+
+        <p>
+            Historical voting patterns and political and
+            economic conditions provide useful information
+            about elections. But they cannot necessarily
+            capture everything happening in a particular
+            election cycle.
+        </p>
+
+        <p>
+            Prediction markets may incorporate additional
+            information, including polling, candidate
+            characteristics, campaign developments and
+            changes in national political sentiment.
+        </p>
+
+        <p>
+            This analysis does not establish which information
+            caused the market to perform better. It does,
+            however, demonstrate the limitations of relying
+            exclusively on historical relationships when
+            forecasting a new election.
+        </p>
+
+        <p>
+            The challenge of election forecasting is not
+            simply understanding how people voted in the past.
+            It is recognizing when the present may be different.
+        </p>
+
+    </section>
+
+
+    <!-- =====================================
+         Methodology
+    ====================================== -->
+
+    <footer class="methodology prose">
+
+        <h2>Methodology</h2>
+
+        <p>
+            This retrospective analysis evaluates 27 eligible
+            U.S. Senate races from the 2026 midterm elections.
+            Historical election data from 2010 through 2024
+            were used for model development and validation.
+        </p>
+
+        <p>
+            Forecast inputs and Polymarket prices were aligned
+            to an October 27, 2026 cutoff, seven days before
+            Election Day.
+        </p>
+
+        <p>
+            Outcome verification included 17 verified official
+            final results, seven provisional official results
+            corroborated by race calls, and three outcomes
+            based on race calls where official statewide
+            results had not been retrieved.
+        </p>
+
+        <p>
+            Some outcomes remained pending formal certification
+            or additional verification at the time of analysis.
+            The findings evaluate forecasting performance,
+            not realized trading profitability.
+        </p>
+
+        <p>
+            Data sources include historical election returns,
+            state election authorities, the Bureau of Labor
+            Statistics and Polymarket.
+        </p>
+
+    </footer>
+
+</main>
+
+<div id="tooltip" role="tooltip" hidden></div>
+
+<script src="js/charts.js"></script>
+<script src="js/scrolly.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
