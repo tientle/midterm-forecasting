@@ -47,6 +47,12 @@ async function loadData() {
         // Initialize scroll-driven visualizations.
         initializeScrolly(raceData, metricsData);
 
+        // Initialize prediction market interactives.
+        initializeMarkets(raceData);
+
+        // Recalculate scroll positions after adding new content.
+        resizeScrolly();
+
         console.log("All visualizations initialized.");
 
     } catch (error) {

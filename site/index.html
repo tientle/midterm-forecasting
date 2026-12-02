@@ -11,6 +11,7 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/scrolly.css">
+    <link rel="stylesheet" href="css/markets.css">
 
     <!-- Visualization and scrollytelling libraries -->
     <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
@@ -47,6 +48,71 @@
         </p>
     </header>
 
+<!-- =====================================
+     Prediction market explainer
+====================================== -->
+
+<section>
+
+    <div class="prose">
+
+        <h2>What does it mean to bet on an election?</h2>
+
+        <p>
+            A prediction market allows participants to trade
+            contracts tied to the outcomes of future events.
+            In an election market, that might mean buying a
+            contract that pays $1 if a particular candidate wins
+            and nothing if they lose.
+        </p>
+
+        <p>
+            As participants buy and sell these contracts,
+            their prices change. A contract trading at 40 cents,
+            for example, can be interpreted as a market-implied
+            probability of approximately 40%.
+        </p>
+
+        <p>
+            This process, known as price discovery, allows
+            markets to aggregate information from participants
+            with different beliefs, knowledge and expectations.
+        </p>
+
+    </div>
+
+    <figure class="market-interactive">
+
+        <div id="contract-explainer"></div>
+
+        <figcaption>
+            An illustrative binary prediction market contract.
+            Adjust the price to explore the relationship between
+            market prices, implied probabilities and potential
+            payoffs. Transaction costs are excluded.
+        </figcaption>
+
+    </figure>
+
+    <div class="prose">
+
+        <p>
+            Market prices are not necessarily perfect estimates
+            of probability. They can also reflect liquidity,
+            trading behavior, transaction costs and differences
+            in how participants interpret available information.
+        </p>
+
+        <p>
+            Nevertheless, they provide an interesting benchmark:
+            can a statistical model using historical information
+            produce better probability estimates than a market
+            aggregating the judgments of its participants?
+        </p>
+
+    </div>
+
+</section>
 
     <!-- =====================================
          Opening scroll-driven visualization
@@ -216,7 +282,68 @@
 
     </section>
 
+<div class="information-framework">
 
+    <div class="information-column model-column">
+
+        <h3>What the model knows</h3>
+
+        <ul>
+            <li>Historical voting patterns</li>
+            <li>Incumbency</li>
+            <li>Presidential party</li>
+            <li>Election cycle</li>
+            <li>Changes in unemployment</li>
+        </ul>
+
+    </div>
+
+    <div class="information-column market-column">
+
+        <h3>What the market may know</h3>
+
+        <ul>
+            <li>Historical and economic data</li>
+            <li>Polling and surveys</li>
+            <li>Campaign developments</li>
+            <li>Candidate characteristics</li>
+            <li>Public sentiment</li>
+        </ul>
+
+    </div>
+
+    <div class="information-output">
+
+        Probability of a Democratic victory
+
+    </div>
+
+</div>
+
+<p class="framework-caption">
+    The market's potential information sources are illustrative.
+    This analysis does not directly observe which information
+    market participants used.
+</p>
+
+<div class="prose">
+<p>
+    Developing a forecasting model requires translating
+    a complex real-world phenomenon into measurable variables.
+    The political and economic model deliberately focuses
+    on a small set of structural conditions that can be
+    measured consistently across election cycles.
+</p>
+
+<p>
+    Prediction markets, by contrast, are not restricted
+    to a predefined set of predictors. Participants may
+    incorporate additional information as it becomes available.
+    This creates an important distinction between the two
+    forecasting approaches.
+</p>
+
+</div>
     <!-- =====================================
          Model performance
     ====================================== -->
@@ -510,45 +637,180 @@
 
     </section>
 
+<!-- =====================================
+     Expected value and forecasting edge
+====================================== -->
 
-    <!-- =====================================
-         Conclusion
-    ====================================== -->
+<section>
 
-    <section class="prose">
+    <div class="prose">
 
-        <h2>What can markets tell us that history can't?</h2>
+        <h2>Would the model have found an edge?</h2>
 
         <p>
-            Historical voting patterns and political and
-            economic conditions provide useful information
-            about elections. But they cannot necessarily
-            capture everything happening in a particular
-            election cycle.
+            For a prediction market participant, forecasting
+            an outcome is only part of the problem. The other
+            part is determining whether the market price
+            accurately reflects the probability of that outcome.
         </p>
 
         <p>
-            Prediction markets may incorporate additional
-            information, including polling, candidate
-            characteristics, campaign developments and
-            changes in national political sentiment.
+            Suppose a model estimates that a candidate has
+            a 70% chance of winning, but the corresponding
+            YES contract trades at 50 cents.
         </p>
 
         <p>
-            This analysis does not establish which information
-            caused the market to perform better. It does,
-            however, demonstrate the limitations of relying
-            exclusively on historical relationships when
-            forecasting a new election.
+            Under the model's assumptions, the contract has
+            a positive expected value of 20 cents. The model
+            believes the market is underestimating the
+            candidate's chances.
+        </p>
+
+    </div>
+
+    <div class="market-equation">
+
+        <span>Expected value</span>
+
+        <div class="equation-main">
+            EV = p − c
+        </div>
+
+        <div class="equation-definitions">
+
+            <span>
+                <strong>p</strong>
+                Model-estimated probability
+            </span>
+
+            <span>
+                <strong>c</strong>
+                Market contract price
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="prose">
+
+        <p>
+            This relationship allows us to examine where
+            the statistical model would have identified
+            apparent pricing discrepancies in the 2026
+            Senate elections.
         </p>
 
         <p>
-            The challenge of election forecasting is not
-            simply understanding how people voted in the past.
-            It is recognizing when the present may be different.
+            Select a state below to compare the model's
+            estimated probability with the market price
+            seven days before Election Day.
         </p>
 
-    </section>
+    </div>
+
+    <figure class="market-interactive">
+
+        <div id="edge-explorer"></div>
+
+        <figcaption>
+            Model-implied expected values are calculated
+            using reconstructed forecasts and historical
+            market prices. Hypothetical payoffs assume
+            execution at the recorded price and exclude
+            transaction costs.
+        </figcaption>
+
+    </figure>
+
+    <div class="prose">
+
+        <p>
+            The distinction between an apparent edge and
+            a genuine forecasting advantage is important.
+            A model can disagree with the market because
+            it has identified information that the market
+            has overlooked, but it can also disagree because
+            the model itself is missing relevant information.
+        </p>
+
+        <p>
+            In several of the races examined here, the
+            political and economic model underestimated
+            the probability of a Democratic victory more
+            severely than Polymarket did.
+        </p>
+
+        <p>
+            The model's disagreement with the market was
+            therefore not necessarily evidence of a profitable
+            opportunity.
+        </p>
+
+    </div>
+
+</section>
+
+ <section class="prose">
+
+    <h2>What can markets tell us that history can't?</h2>
+
+    <p>
+        The central question of this project was whether
+        a statistical model using historical political and
+        economic information could outperform a prediction
+        market in forecasting the 2026 Senate elections.
+    </p>
+
+    <p>
+        Adding political and economic variables improved
+        upon a simpler historical voting model. However,
+        Polymarket produced more accurate probability
+        estimates across the elections examined.
+    </p>
+
+    <p>
+        One possible explanation lies in the information
+        aggregation mechanism of prediction markets.
+        While a statistical model is restricted to its
+        selected predictors and learned historical
+        relationships, market participants may respond
+        to emerging information in real time.
+    </p>
+
+    <p>
+        From a market efficiency perspective, identifying
+        a genuine forecasting advantage requires more
+        than developing a model that disagrees with
+        prevailing market prices. It requires information
+        or analytical methods that improve upon what
+        those prices already reflect.
+    </p>
+
+    <p>
+        These findings do not establish that prediction
+        markets are always efficient, nor do they identify
+        the specific information responsible for Polymarket's
+        stronger performance. Market prices may also be
+        affected by liquidity, trading behavior and other
+        market frictions.
+    </p>
+
+    <p>
+        Instead, this analysis illustrates the difficulty
+        of forecasting a changing political environment
+        using historical relationships alone.
+    </p>
+
+    <p>
+        The challenge is not simply understanding how
+        people voted in the past. It is recognizing when
+        the present may be different — and determining
+        whether the market has already recognized it.
+    </p>
+
+</section>
 
 
     <!-- =====================================
@@ -601,6 +863,7 @@
 
 <script src="js/charts.js"></script>
 <script src="js/scrolly.js"></script>
+<script src="js/markets.js"></script>
 <script src="js/main.js"></script>
 
 </body>

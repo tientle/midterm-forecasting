@@ -1,0 +1,465 @@
+
+/* ========================================
+   Prediction market interactives
+======================================== */
+
+.market-interactive {
+    max-width: 780px;
+    margin: 55px auto;
+}
+
+.market-widget {
+    font-family: "DM Sans", sans-serif;
+    padding: 32px 0;
+    border-top: 1px solid #d9d7d2;
+    border-bottom: 1px solid #d9d7d2;
+    color: #252525;
+}
+
+.market-widget h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 24px;
+}
+
+.market-widget p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.market-small-label {
+    font-size: 12px;
+    color: #686868;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.market-large-value {
+    display: block;
+    font-size: clamp(38px, 7vw, 66px);
+    font-weight: 650;
+    line-height: 1.1;
+    letter-spacing: -0.05em;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* ========================================
+   Contract price explainer
+======================================== */
+
+.contract-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin: 30px 0;
+}
+
+.contract-value {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contract-price {
+    color: #287d70;
+}
+
+.contract-slider-wrapper {
+    margin: 35px 0;
+}
+
+.contract-slider {
+    display: block;
+    width: 100%;
+    height: 8px;
+    margin: 16px 0;
+    border-radius: 5px;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+.contract-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    background: #287d70;
+    border: 3px solid #faf9f6;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #287d70;
+}
+
+.contract-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #287d70;
+    border: 3px solid #faf9f6;
+    border-radius: 50%;
+}
+
+.contract-slider:focus-visible {
+    outline: 2px solid #287d70;
+    outline-offset: 8px;
+}
+
+.slider-endpoints {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #686868;
+}
+
+.contract-payoffs {
+    margin: 30px 0;
+}
+
+.market-detail-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid #d9d7d2;
+    font-size: 14px;
+}
+
+.market-detail-row strong {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    text-align: right;
+}
+
+.payoff-positive {
+    color: #287d70;
+}
+
+.payoff-negative {
+    color: #b66b60;
+}
+
+.market-explanation {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #686868;
+    margin-top: 22px;
+}
+
+
+/* ========================================
+   Information framework
+======================================== */
+
+.information-framework {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 30px;
+    row-gap: 35px;
+    margin: 45px 0 16px;
+    font-family: "DM Sans", sans-serif;
+}
+
+.information-column {
+    position: relative;
+    padding: 18px 0;
+    border-top: 3px solid;
+}
+
+.model-column {
+    border-color: #527fa8;
+}
+
+.market-column {
+    border-color: #287d70;
+}
+
+.information-column h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 18px;
+    font-weight: 600;
+}
+
+.model-column h3 {
+    color: #527fa8;
+}
+
+.market-column h3 {
+    color: #287d70;
+}
+
+.information-column ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.information-column li {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.model-column li::marker {
+    color: #527fa8;
+}
+
+.market-column li::marker {
+    color: #287d70;
+}
+
+.information-column::after {
+    content: "↓";
+    display: block;
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 22px;
+    color: #999;
+}
+
+.information-output {
+    grid-column: 1 / -1;
+    border-top: 1px solid #d9d7d2;
+    border-bottom: 1px solid #d9d7d2;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.framework-caption {
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #686868;
+}
+
+
+/* ========================================
+   Expected value equation
+======================================== */
+
+.market-equation {
+    max-width: 680px;
+    margin: 55px auto;
+    padding: 35px 0;
+    text-align: center;
+    border-top: 1px solid #d9d7d2;
+    border-bottom: 1px solid #d9d7d2;
+}
+
+.market-equation > span {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    color: #686868;
+}
+
+.equation-main {
+    font-size: clamp(42px, 8vw, 72px);
+    font-style: italic;
+    line-height: 1.4;
+    letter-spacing: -0.03em;
+}
+
+.equation-definitions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    color: #686868;
+}
+
+.equation-definitions strong {
+    color: #252525;
+    font-style: italic;
+    margin-right: 4px;
+}
+
+
+/* ========================================
+   State-level expected value explorer
+======================================== */
+
+.edge-selector {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 16px;
+    border: 1px solid #bdbab5;
+    border-radius: 3px;
+    background: transparent;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    color: #252525;
+    cursor: pointer;
+}
+
+.edge-selector:focus-visible {
+    outline: 2px solid #287d70;
+    outline-offset: 3px;
+}
+
+.edge-probabilities {
+    margin: 32px 0;
+}
+
+.edge-probability-row {
+    margin: 22px 0;
+}
+
+.edge-probability-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.edge-probability-header strong {
+    font-variant-numeric: tabular-nums;
+}
+
+.edge-track {
+    height: 14px;
+    background: #e5e3df;
+    position: relative;
+    border-radius: 2px;
+}
+
+.edge-track::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -4px;
+    bottom: -4px;
+    border-left: 1px dashed #999;
+}
+
+.edge-fill {
+    height: 100%;
+    border-radius: 2px;
+}
+
+.edge-axis {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #686868;
+    margin-top: 8px;
+}
+
+.edge-results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 25px 0;
+    border-top: 1px solid #d9d7d2;
+    border-bottom: 1px solid #d9d7d2;
+}
+
+.edge-result {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.edge-result .market-large-value {
+    font-size: clamp(30px, 6vw, 48px);
+}
+
+.edge-outcome {
+    margin-top: 25px;
+}
+
+.edge-interpretation {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 22px;
+}
+
+.edge-outcome-note {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #686868;
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   Responsive layout
+======================================== */
+
+@media (max-width: 600px) {
+
+    .market-widget {
+        padding: 24px 0;
+    }
+
+    .contract-values {
+        gap: 18px;
+    }
+
+    .market-detail-row {
+        font-size: 13px;
+    }
+
+    .information-framework {
+        column-gap: 20px;
+    }
+
+    .information-column h3 {
+        font-size: 15px;
+    }
+
+    .information-column li {
+        font-size: 13px;
+    }
+
+    .edge-results {
+        gap: 15px;
+    }
+
+    .edge-probability-header {
+        font-size: 13px;
+    }
+
+    .equation-definitions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
+
+
+/* ========================================
+   Reduced motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .market-widget * {
+        transition: none !important;
+    }
+
+}
+
+/* ========================================
+   Information framework width and alignment
+======================================== */
+
+.information-framework {
+    max-width: 680px;
+    margin: 45px auto 16px;
+}
+
+.framework-caption {
+    max-width: 680px;
+    margin: 0 auto 30px;
+}
