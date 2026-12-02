@@ -1,0 +1,7 @@
+{
+  "official/ia_summary.zip": "https://electionresults.iowa.gov/IA/127077/387428/reports/summary.zip",
+  "official/co_detailxml.zip": "https://results.enr.clarityelections.com/CO/127407/387511/reports/detailxml.zip",
+  "official/co_summary_versioned.json": "https://results.enr.clarityelections.com/CO/127407/387511/json/en/summary.json",
+  "official/ia_summary_versioned.json": "https://results.enr.clarityelections.com/IA/127077/387428/json/en/summary.json",
+  "official/sc_summary_versioned.json": "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json"
+}

@@ -1,0 +1,708 @@
+{
+  "senate_data": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13887039?format=original",
+    "data": {
+      "columns": [
+        "year",
+        "state",
+        "state_po",
+        "state_fips",
+        "state_cen",
+        "state_ic",
+        "office",
+        "district",
+        "stage",
+        "special",
+        "candidate",
+        "party_detailed",
+        "writein",
+        "mode",
+        "candidatevotes",
+        "totalvotes",
+        "unofficial",
+        "version",
+        "party_simplified"
+      ],
+      "candidate_rows": 3945,
+      "years": [
+        "1976",
+        "1978",
+        "1980",
+        "1982",
+        "1984",
+        "1986",
+        "1988",
+        "1990",
+        "1992",
+        "1994",
+        "1996",
+        "1998",
+        "2000",
+        "2002",
+        "2004",
+        "2006",
+        "2008",
+        "2010",
+        "2012",
+        "2014",
+        "2016",
+        "2018",
+        "2020",
+        "2021",
+        "2022",
+        "2024"
+      ],
+      "race_counts": {
+        "2010": 37,
+        "2012": 33,
+        "2014": 36,
+        "2016": 34,
+        "2018": 35,
+        "2020": 35,
+        "2022": 35,
+        "2024": 35
+      },
+      "sample": [
+        {
+          "year": "1976",
+          "state": "ARIZONA",
+          "state_po": "AZ",
+          "state_fips": "4",
+          "state_cen": "86.0",
+          "state_ic": "61",
+          "office": "US SENATE",
+          "district": "statewide",
+          "stage": "gen",
+          "special": "False",
+          "candidate": "ALLAN NORWITZ",
+          "party_detailed": "LIBERTARIAN",
+          "writein": "False",
+          "mode": "total",
+          "candidatevotes": "7310.0",
+          "totalvotes": "741210.0",
+          "unofficial": "False",
+          "version": "20210114",
+          "party_simplified": "LIBERTARIAN"
+        },
+        {
+          "year": "1976",
+          "state": "ARIZONA",
+          "state_po": "AZ",
+          "state_fips": "4",
+          "state_cen": "86.0",
+          "state_ic": "61",
+          "office": "US SENATE",
+          "district": "statewide",
+          "stage": "gen",
+          "special": "False",
+          "candidate": "BOB FIELD",
+          "party_detailed": "INDEPENDENT",
+          "writein": "False",
+          "mode": "total",
+          "candidatevotes": "10765.0",
+          "totalvotes": "741210.0",
+          "unofficial": "False",
+          "version": "20210114",
+          "party_simplified": "OTHER"
+        },
+        {
+          "year": "1976",
+          "state": "ARIZONA",
+          "state_po": "AZ",
+          "state_fips": "4",
+          "state_cen": "86.0",
+          "state_ic": "61",
+          "office": "US SENATE",
+          "district": "statewide",
+          "stage": "gen",
+          "special": "False",
+          "candidate": "DENNIS DECONCINI",
+          "party_detailed": "DEMOCRAT",
+          "writein": "False",
+          "mode": "total",
+          "candidatevotes": "400334.0",
+          "totalvotes": "741210.0",
+          "unofficial": "False",
+          "version": "20210114",
+          "party_simplified": "DEMOCRAT"
+        }
+      ],
+      "stage_counts": {
+        "gen": 1196,
+        "GEN": 314,
+        "runoff": 4,
+        "GEN RUNOFF": 2
+      }
+    }
+  },
+  "senate_codebook": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/6708560",
+    "data": {
+      "bytes": 3700,
+      "content_type": "text/markdown",
+      "text": "#Codebook for U.S. Senate Returns 1976\u20132018\n\nThe data file `1976-2018-senate` contains constituency (state-level) returns for elections to the U.S. Senate from 1976 to 2018.  The data source is the document \"[Statistics of the Congressional Election](http://history.house.gov/Institution/Election-Statistics/Election-Statistics/),\" published biennially by the Clerk of the U.S. House of Representatives. 2018 data comes from official state election websites (in some cases, they are marked as unofficial, and will be updated at a later time). Uncontested races are identified with a vote total of 1. \n\n##Variables \nThe variables are listed as they appear in the data file.  \n\n###year\n - **Description**: year in which election was held\n \n---------------\n\n###state\n - **Description**: state name\n\n ---------------\n \n###state_po\n - **Description**: U.S. postal code state abbreviation\n\n ---------------\n \n###state_fips\n - **Description**: State FIPS code\n\n----------------\n\n###state_cen\n - **Description**: U.S. Census state code\n\n ---------------\n \n### state_ic\n - **Description**: ICPSR state code\n\n --------------- \n \n###office\n- **Description**: U.S. SENATE (constant)\n  \n---------------\n\n### district\n - **Description**: statewide (constant)\n\n---------------\n\n### stage\n - **Description**: electoral stage\n - **Coding**: \n\n| code | definition |\n|:---|:---|\n| \"gen\" | general elections |\n| \"runoff\" | runoff elections |\n| \"pri\" | primary elections |\n\n - **Note**: Only appears in special cases. Consult original House Clerk report for these cases.\n\n----------------\n\n### special\n- **Description**: special election\n- Coding  \n\n| code | definition |\n|:---|:---|\n| \"TRUE\" | special elections |\n| \"FALSE\" | regular elections |\n\n----------------\n\n### candidate\n  - **Description**: name of the candidate, upper case\n  - **Note**: The name is as it appears in the House Clerk report.\n\n----------------\n\n### party_detailed\n- **Description**: party of the candidate (always entirely uppercase)\n  - **Note**: Parties are as they appear in the House Clerk report. In states that allow candidates to appear on multiple party lines, separate vote totals are indicated for each party.  Therefore, for analysis that involves candidate totals, it will be necessary to aggregate across all party lines within a district.  For analysis that focuses on two-party vote totals, it will be necessary to account for major party candidates who receive votes under multiple party labels. Minnesota party labels are given as they appear on the Minnesota ballots. Future versions of this file will include codes for candidates who are endorsed by major parties, regardless of the party label under which they receive votes.\n\t\n### party_simplified\n- **Description**: party of the candidate (always entirely uppercase)\nThe entries will be one of: DEMOCRAT, REPUBLICAN, LIBERTARIAN, OTHER\n\t\n----------------\n\t\n### writein\n- **Description**: vote totals associated with write-in candidates\n- **Coding**:\n\n| code | definition |\n|:---|:---|\n| \"TRUE\" | write-in candidates |\n| \"FALSE\" | non-write-in candidates |\n\n-----------------\n\n### mode\n- **Description**: mode of voting; states with data that doesn't break down returns by mode are marked as \"total\"\n\n----------------\n\t\n### candidatevotes \n - **Description**: votes received by this candidate for this particular party\n\n----------------\n\n### totalvotes\n - **Description**: total number of votes cast for this election\n\n ----------------\n\n### unofficial\n- **Description**: TRUE/FALSE indicator for unofficial result (to be updated later); this appears only for 2018 data in some cases\n\n----------------\n\n### version  \n- **Description**: date when this dataset was finalize\n"
+    }
+  },
+  "pres_metadata": {
+    "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/42MVDX",
+    "data": {
+      "status": "OK",
+      "data": {
+        "id": 3072251,
+        "identifier": "DVN/42MVDX",
+        "persistentUrl": "https://doi.org/10.7910/DVN/42MVDX",
+        "protocol": "doi",
+        "authority": "10.7910",
+        "separator": "/",
+        "publisher": "Harvard Dataverse",
+        "publicationDate": "2017-11-01",
+        "storageIdentifier": "s3://10.7910/DVN/42MVDX",
+        "effectiveDatasetFileCountLimit": 1000,
+        "datasetFileUploadsAvailable": 986,
+        "datasetType": "dataset",
+        "locks": [],
+        "latestVersion": {
+          "id": 747246,
+          "datasetId": 3072251,
+          "datasetPersistentId": "doi:10.7910/DVN/42MVDX",
+          "datasetType": "dataset",
+          "storageIdentifier": "s3://10.7910/DVN/42MVDX",
+          "versionNumber": 10,
+          "internalVersionNumber": 4,
+          "versionMinorNumber": 1,
+          "versionState": "RELEASED",
+          "latestVersionPublishingState": "RELEASED",
+          "UNF": "UNF:6:xpBppxfswpr+u9xZe7/u7w==",
+          "lastUpdateTime": "2026-09-04T16:15:49Z",
+          "releaseTime": "2026-09-04T16:15:49Z",
+          "createTime": "2026-09-04T16:15:27Z",
+          "publicationDate": "2017-11-01",
+          "citationDate": "2017-11-01",
+          "effectiveDatasetFileCountLimit": 1000,
+          "datasetFileUploadsAvailable": 986,
+          "license": {
+            "name": "CC0 1.0",
+            "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+            "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+            "rightsIdentifier": "CC0-1.0",
+            "rightsIdentifierScheme": "SPDX",
+            "schemeUri": "https://spdx.org/licenses/",
+            "languageCode": "en"
+          },
+          "fileAccessRequest": false,
+          "metadataBlocks": {
+            "citation": {
+              "displayName": "Citation Metadata",
+              "name": "citation",
+              "fields": [
+                {
+                  "typeName": "title",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "U.S. President 1976\u20132024"
+                },
+                {
+                  "typeName": "author",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "authorName": {
+                        "typeName": "authorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "MIT Election Data and Science Lab"
+                      },
+                      "authorAffiliation": {
+                        "typeName": "authorAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Massachusetts Institute of Technology"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "datasetContact",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "datasetContactName": {
+                        "typeName": "datasetContactName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Zayne Sember"
+                      },
+                      "datasetContactAffiliation": {
+                        "typeName": "datasetContactAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Massachusetts Institute of Technology"
+                      },
+                      "datasetContactEmail": {
+                        "typeName": "datasetContactEmail",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "zayne@mit.edu"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "dsDescription",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "dsDescriptionValue": {
+                        "typeName": "dsDescriptionValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "This data file contains constituency (state-level) returns for elections to the U.S. presidency from 1976 to 2024."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "subject",
+                  "multiple": true,
+                  "typeClass": "controlledVocabulary",
+                  "value": [
+                    "Social Sciences"
+                  ]
+                },
+                {
+                  "typeName": "keyword",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "keywordValue": {
+                        "typeName": "keywordValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Elections"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "topicClassification",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "topicClassValue": {
+                        "typeName": "topicClassValue",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Election Returns"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "producer",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "producerName": {
+                        "typeName": "producerName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "MIT Election Data and Science Lab"
+                      },
+                      "producerAffiliation": {
+                        "typeName": "producerAffiliation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Massachusetts Institute of Technology"
+                      },
+                      "producerAbbreviation": {
+                        "typeName": "producerAbbreviation",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "MEDSL"
+                      },
+                      "producerURL": {
+                        "typeName": "producerURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "http://electionlab.mit.edu"
+                      },
+                      "producerLogoURL": {
+                        "typeName": "producerLogoURL",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "http://electionlab.mit.edu/sites/default/files/medsl-web-large-off_0.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "contributor",
+                  "multiple": true,
+                  "typeClass": "compound",
+                  "value": [
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Data Manager"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Zayne Sember"
+                      }
+                    },
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Project Leader"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Charles Stewart III"
+                      }
+                    },
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Data Collector"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Stepehen Pettigrew"
+                      }
+                    },
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Data Collector"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "Honor Durham"
+                      }
+                    },
+                    {
+                      "contributorType": {
+                        "typeName": "contributorType",
+                        "multiple": false,
+                        "typeClass": "controlledVocabulary",
+                        "value": "Data Manager"
+                      },
+                      "contributorName": {
+                        "typeName": "contributorName",
+                        "multiple": false,
+                        "typeClass": "primitive",
+                        "value": "James Dunham"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "typeName": "depositor",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "Agadjanian, Alexander"
+                },
+                {
+                  "typeName": "dateOfDeposit",
+                  "multiple": false,
+                  "typeClass": "primitive",
+                  "value": "2019-04-24"
+                },
+                {
+                  "typeName": "relatedDatasets",
+                  "multiple": true,
+                  "typeClass": "primitive",
+                  "value": [
+                    "U.S. Senate 1976\u20132024",
+                    "U.S. House 1976\u20132024"
+                  ]
+                }
+              ]
+            }
+          },
+          "files": [
+            {
+              "description": "Time series data set of presidential returns by state",
+              "label": "1976-2024-president.csv",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 747246,
+              "dataFile": {
+                "id": 13887042,
+                "persistentId": "",
+                "filename": "1976-2024-president.csv",
+                "contentType": "text/comma-separated-values",
+                "friendlyType": "Comma Separated Values",
+                "filesize": 514108,
+                "description": "Time series data set of presidential returns by state",
+                "storageIdentifier": "s3://dvn-cloud-iqss:19e17cf541e-b26c7275c4d6",
+                "rootDataFileId": 4299753,
+                "previousDataFileId": 13887037,
+                "md5": "405af83db7625cb35d8c19a5ebe029ff",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "405af83db7625cb35d8c19a5ebe029ff"
+                },
+                "tabularData": false,
+                "creationDate": "2026-05-11",
+                "publicationDate": "2026-05-11",
+                "lastUpdateTime": "2026-09-04T16:15:49Z",
+                "fileAccessRequest": false
+              }
+            },
+            {
+              "description": "readme file for the presidential returns data",
+              "label": "codebook-us-president-1976-2020.md",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 747246,
+              "dataFile": {
+                "id": 7241480,
+                "persistentId": "",
+                "filename": "codebook-us-president-1976-2020.md",
+                "contentType": "text/markdown",
+                "friendlyType": "Markdown Text",
+                "filesize": 3176,
+                "description": "readme file for the presidential returns data",
+                "storageIdentifier": "s3://dvn-cloud:18963f9fe17-afeda902f75e",
+                "rootDataFileId": 4299754,
+                "previousDataFileId": 4299754,
+                "md5": "d40a38c2847781b54f002aa893921ef8",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "d40a38c2847781b54f002aa893921ef8"
+                },
+                "tabularData": false,
+                "creationDate": "2023-07-17",
+                "publicationDate": "2023-07-17",
+                "lastUpdateTime": "2026-09-04T16:15:49Z",
+                "fileAccessRequest": false
+              }
+            },
+            {
+              "description": "A csv of the sources for the elections data",
+              "label": "sources-president.tab",
+              "restricted": false,
+              "version": 1,
+              "datasetVersionId": 747246,
+              "dataFile": {
+                "id": 4304791,
+                "persistentId": "",
+                "filename": "sources-president.tab",
+                "contentType": "text/tab-separated-values",
+                "friendlyType": "Tab-Delimited",
+                "filesize": 5038,
+                "description": "A csv of the sources for the elections data",
+                "storageIdentifier": "s3://dvn-cloud:1771b28b2e1-a82abdafa104",
+                "originalFileFormat": "text/csv",
+                "originalFormatLabel": "Comma Separated Values",
+                "originalFileSize": 4580,
+                "originalFileName": "sources-president.csv",
+                "UNF": "UNF:6:xpBppxfswpr+u9xZe7/u7w==",
+                "rootDataFileId": -1,
+                "md5": "ee979c4c5ea7a6df903db86dab3f869e",
+                "checksum": {
+                  "type": "MD5",
+                  "value": "ee979c4c5ea7a6df903db86dab3f869e"
+                },
+                "tabularData": true,
+                "creationDate": "2021-01-19",
+                "publicationDate": "2023-07-17",
+                "lastUpdateTime": "2026-09-04T16:15:49Z",
+                "fileAccessRequest": false
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kalshi_candles": {
+    "url": "https://external-api.kalshi.com/trade-api/v2/series/SENATENC/markets/SENATENC-26-D/candlesticks?start_ts=1793030400&end_ts=1793116800&period_interval=1",
+    "data": {
+      "count": 137,
+      "first": [
+        {
+          "end_period_ts": 1793030640,
+          "open_interest_fp": "1443981.14",
+          "price": {
+            "close_dollars": "0.9680",
+            "high_dollars": "0.9680",
+            "low_dollars": "0.9680",
+            "mean_dollars": "0.9680",
+            "open_dollars": "0.9680",
+            "previous_dollars": "0.9690"
+          },
+          "volume_fp": "10.29",
+          "yes_ask": {
+            "close_dollars": "0.9680",
+            "high_dollars": "0.9680",
+            "low_dollars": "0.9680",
+            "open_dollars": "0.9680"
+          },
+          "yes_bid": {
+            "close_dollars": "0.9630",
+            "high_dollars": "0.9630",
+            "low_dollars": "0.9630",
+            "open_dollars": "0.9630"
+          }
+        }
+      ],
+      "last": [
+        {
+          "end_period_ts": 1793116080,
+          "open_interest_fp": "1443625.16",
+          "price": {
+            "previous_dollars": "0.9660"
+          },
+          "volume_fp": "0.00",
+          "yes_ask": {
+            "close_dollars": "0.9670",
+            "high_dollars": "0.9670",
+            "low_dollars": "0.9670",
+            "open_dollars": "0.9670"
+          },
+          "yes_bid": {
+            "close_dollars": "0.9660",
+            "high_dollars": "0.9660",
+            "low_dollars": "0.9660",
+            "open_dollars": "0.9660"
+          }
+        }
+      ],
+      "full_response_sha256": "6f2bccdb47199c038ee9502e30a614bcfd8347612ac2a8b34d8f6fbc344638bd"
+    }
+  },
+  "poly_alabama_search": {
+    "url": "https://gamma-api.polymarket.com/public-search?q=Alabama%20Senate&keep_closed_markets=1&limit_per_type=10",
+    "data": {
+      "event_summaries": [
+        {
+          "id": "32224",
+          "slug": "which-party-will-win-the-senate-in-2026",
+          "title": "Which party will win the Senate in 2026?"
+        },
+        {
+          "id": "32225",
+          "slug": "which-party-will-win-the-house-in-2026",
+          "title": "Which party will win the House in 2026?"
+        },
+        {
+          "id": "870850",
+          "slug": "alabama-senate-election-turnout",
+          "title": "Alabama Senate Election: Turnout"
+        },
+        {
+          "id": "57637",
+          "slug": "alabama-senate-election-winner-154",
+          "title": "Alabama Senate Election Winner"
+        },
+        {
+          "id": "797145",
+          "slug": "alabama-senate-margin-of-victory-2026",
+          "title": "Alabama Senate Election Margin of Victory"
+        },
+        {
+          "id": "51620",
+          "slug": "paul-finebaum-announces-alabama-senate-run-by-december-31",
+          "title": "Paul Finebaum announces Alabama Senate run by December 31?"
+        },
+        {
+          "id": "80071",
+          "slug": "alabama-republican-senate-primary-winner",
+          "title": "Alabama Republican Senate Primary Winner"
+        },
+        {
+          "id": "80065",
+          "slug": "alabama-democratic-senate-primary-winner",
+          "title": "Alabama Democratic Senate Primary Winner"
+        },
+        {
+          "id": "3302",
+          "slug": "will-katie-britt-win-the-2022-alabama-republican-senate-nomination",
+          "title": "Will Katie Britt win the 2022 Alabama Republican Senate nomination?"
+        },
+        {
+          "id": "1143586",
+          "slug": "closest-senate-race",
+          "title": "Closest Senate Race?"
+        }
+      ]
+    }
+  },
+  "poly_alaska": {
+    "url": "https://gamma-api.polymarket.com/events?slug=alaska-senate-election-winner",
+    "data": {
+      "event_summaries": [
+        {
+          "id": "59233",
+          "slug": "alaska-senate-election-winner",
+          "title": "Alaska Senate Election Winner"
+        }
+      ]
+    }
+  },
+  "fred_csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NCUR&cosd=2025-09-01&coed=2026-09-30",
+    "error": "The read operation timed out"
+  },
+  "bls_september": {
+    "url": "https://www.bls.gov/news.release/archives/laus_10202026.htm",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "bea_regional": {
+    "url": "https://apps.bea.gov/regional/zip/SARPI.zip",
+    "data": {
+      "bytes": 28185,
+      "content_type": "text/html"
+    }
+  },
+  "poly_alaska_history": {
+    "url": "https://clob.polymarket.com/prices-history?market=72139607190315861034411702195742538105117960260100800877125381826122747504258&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "data": {
+      "count": 1414,
+      "first": [
+        {
+          "t": 1793030422,
+          "p": 0.745
+        }
+      ],
+      "last": [
+        {
+          "t": 1793116762,
+          "p": 0.745
+        }
+      ],
+      "full_response_sha256": "31075116fad962e1133f18b7deae84fa5cc255c79e2de0ce37f28035f23db827"
+    },
+    "market": {
+      "id": "634976",
+      "question": "Will Mary Peltola win the Alaska Senate race in 2026?",
+      "description": "This market will resolve according to the winner of the 2026 midterm Alaska U.S. Senate election, inclusive of any run-offs, currently scheduled for November 3, 2026.\n\nIf the results of the election are not confirmed by July 31, 2027, this market will resolve to \"Other\".\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on official certification.",
+      "clobTokenIds": "[\"72139607190315861034411702195742538105117960260100800877125381826122747504258\", \"38274379050640062523611849065721372699838119672720475300345842413156391540232\"]",
+      "outcomes": "[\"Yes\", \"No\"]"
+    }
+  }
+}

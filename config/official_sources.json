@@ -1,0 +1,16 @@
+{
+  "official/de.json": "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json",
+  "official/co_summary.json": "https://results.enr.clarityelections.com/CO/127407/json/en/summary.json",
+  "official/ia_summary.json": "https://results.enr.clarityelections.com/IA/127077/json/en/summary.json",
+  "official/ma.html": "https://electionstats.state.ma.us/elections/view/173531/",
+  "official/mi.html": "https://www.michigan.gov/sos/elections/election-results-and-data",
+  "official/nh.html": "https://www.sos.nh.gov/2026-general-election-results",
+  "official/nj.html": "https://www.nj.gov/state/elections/election-information-2026.shtml",
+  "official/tn.html": "https://sos.tn.gov/elections/results",
+  "official/ky.html": "https://elect.ky.gov/results/2020-2029/Pages/2026.aspx",
+  "official/ms.html": "https://www.sos.ms.gov/elections-voting/election-results",
+  "official/wy.pdf": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Election_Results.pdf",
+  "official/al.pdf": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+  "official/sd.pdf": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
+  "official/wy2020.pdf": "https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.pdf"
+}

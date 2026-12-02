@@ -1,0 +1,5 @@
+state,election_year,candidate,party,reason,source_url
+WY,2020,CYNTHIA M. LUMMIS,REPUBLICAN,Missing MEDSL party label; official pre-election candidate roster identifies Republican,https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.pdf
+WY,2020,MERAV BEN DAVID,DEMOCRAT,Missing MEDSL party label; official pre-election candidate roster identifies Democratic,https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.pdf
+WI,2010,"ERNEST J. PAGELS, JR.",OTHER,Named write-in erroneously coded as non-write-in Republican; not a second Republican nominee,https://www.fec.gov/resources/cms-content/documents/2010senate.pdf#page=19
+AZ,2022,ROXANNE RENEE RODRIGUEZ,OTHER,Named write-in erroneously coded as non-write-in Republican; FEC general party code W,https://www.fec.gov/resources/cms-content/documents/federalelections2022.pdf#page=26

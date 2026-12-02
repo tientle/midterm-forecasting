@@ -1,0 +1,48 @@
+{
+  "checks_passed": 21,
+  "checks": [
+    "unique race identifiers",
+    "eligible and excluded races disjoint",
+    "all inventoried contests accounted for",
+    "chronological split matches frozen design",
+    "all six predictors observed",
+    "binary predictors and mutually exclusive incumbent parties",
+    "prior presidential election precedes cutoff",
+    "presidential margin in percentage points",
+    "historical and test cutoffs use the same local rule",
+    "unemployment releases precede each forecast",
+    "unemployment changes reconcile within vintage",
+    "interaction is recorded without feature selection",
+    "model input file contains only identifiers and approved features",
+    "all historical binary outcomes present",
+    "all five historical provisional flags cross-checked",
+    "all eligible test contracts match party nominee outcome",
+    "market probabilities bounded and observed before cutoff",
+    "no final label inferred from provisional count",
+    "official major party candidates reconcile with modeled candidates",
+    "both major party vote counts positive where observed",
+    "training and website remain disabled"
+  ],
+  "rows": 267,
+  "by_split": {
+    "train": 181,
+    "validation": 59,
+    "test": 27
+  },
+  "final_test_complete": false,
+  "pending_final_test_states": [
+    "AR",
+    "CO",
+    "IL",
+    "KY",
+    "NJ",
+    "OR",
+    "RI",
+    "SC",
+    "TX",
+    "VA",
+    "WV"
+  ],
+  "model_trained": false,
+  "website_started": false
+}

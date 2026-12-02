@@ -1,0 +1,1658 @@
+{
+  "assessment_date": "2026-12-01",
+  "cutoff_utc": "2026-10-27T16:00:00Z",
+  "max_staleness_hours": 24,
+  "polymarket": [
+    {
+      "state": "alabama",
+      "discovery": {
+        "url": "https://gamma-api.polymarket.com/events?slug=alabama-senate-election-winner",
+        "data": []
+      }
+    },
+    {
+      "state": "alaska",
+      "event_id": "59233",
+      "questions": [
+        "Will Dan Sullivan win the Alaska Senate race in 2026?",
+        "Will Ann Diener win the Alaska Senate race in 2026?",
+        "Will Mary Peltola win the Alaska Senate race in 2026?",
+        "Will Dustin Darden win the Alaska Senate race in 2026?",
+        "Will Richard Grayson win the Alaska Senate race in 2026?",
+        "Will Daniel J. Sullivan Jr. win the Alaska Senate race in 2026?",
+        "Will David Leslie win the Alaska Senate race in 2026?",
+        "Will Candidate C win the Alaska Senate race in 2026?",
+        "Will Candidate D win the Alaska Senate race in 2026?",
+        "Will Candidate E win the Alaska Senate race in 2026?",
+        "Will Candidate F win the Alaska Senate race in 2026?",
+        "Will Candidate G win the Alaska Senate race in 2026?",
+        "Will Candidate H win the Alaska Senate race in 2026?",
+        "Will Candidate I win the Alaska Senate race in 2026?",
+        "Will Candidate J win the Alaska Senate race in 2026?",
+        "Will Candidate K win the Alaska Senate race in 2026?",
+        "Will Candidate L win the Alaska Senate race in 2026?",
+        "Will Candidate M win the Alaska Senate race in 2026?",
+        "Will Candidate N win the Alaska Senate race in 2026?",
+        "Will Candidate O win the Alaska Senate race in 2026?",
+        "Will Candidate P win the Alaska Senate race in 2026?",
+        "Will Candidate Q win the Alaska Senate race in 2026?",
+        "Will Candidate R win the Alaska Senate race in 2026?",
+        "Will Candidate S win the Alaska Senate race in 2026?",
+        "Will Candidate T win the Alaska Senate race in 2026?",
+        "Will Candidate U win the Alaska Senate race in 2026?",
+        "Will Candidate V win the Alaska Senate race in 2026?",
+        "Will Candidate W win the Alaska Senate race in 2026?",
+        "Will a candidate not listed above win the Alaska Senate race in 2026?"
+      ]
+    },
+    {
+      "state": "arkansas",
+      "event_id": "57639",
+      "market_id": "630653",
+      "question": "Will the Democrats win the Arkansas Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-arkansas-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Arkansas U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xfd583ce731a731f6500cf5427090f1e708ec102140146200306b56c489ed4364",
+      "yes_token_id": "68370995073141964079913803663665941780115677360430806954011390499916208708512",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=arkansas-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=68370995073141964079913803663665941780115677360430806954011390499916208708512&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030423,
+        "p": 0.0505
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.05
+      }
+    },
+    {
+      "state": "colorado",
+      "event_id": "57640",
+      "market_id": "630666",
+      "question": "Will the Democrats win the Colorado Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-colorado-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Colorado U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x3f8d20cfcf2136d0c001663603c2d7f7be0fb920534d09a193f3165a40fe9469",
+      "yes_token_id": "68194463917260305435439145066031544476540679280823247532132832363696000101185",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=colorado-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=68194463917260305435439145066031544476540679280823247532132832363696000101185&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030424,
+        "p": 0.9905
+      },
+      "last_point": {
+        "t": 1793116763,
+        "p": 0.9905
+      }
+    },
+    {
+      "state": "delaware",
+      "event_id": "57641",
+      "market_id": "630679",
+      "question": "Will the Democrats win the Delaware Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-delaware-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Delaware U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xad23b96e7a01232f86955c2a719bd7b63f937e093a220bad52fbc8bd0664dedb",
+      "yes_token_id": "109467029375682717672947466588331781838347232688418556926634334189471462678711",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=delaware-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=109467029375682717672947466588331781838347232688418556926634334189471462678711&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030421,
+        "p": 0.978
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.971
+      }
+    },
+    {
+      "state": "georgia",
+      "event_id": "57642",
+      "market_id": "630692",
+      "question": "Will the Democrats win the Georgia Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-georgia-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Georgia U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x3c5b93b91196c8db64e63c424979da8cfbf44a4501afd70d2480ee28fbf306a2",
+      "yes_token_id": "21024219148268989748704207701411444044468128261642675917026452687231462203167",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=georgia-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=21024219148268989748704207701411444044468128261642675917026452687231462203167&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.9595
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.957
+      }
+    },
+    {
+      "state": "idaho",
+      "event_id": "57643",
+      "market_id": "630705",
+      "question": "Will the Democrats win the Idaho Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-idaho-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Idaho U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xbf4144ee69c04fafaf23f455cee1e240cb4a643aec6276ef6159929a4a070280",
+      "yes_token_id": "106941193163110167696426338043140728938381127310653153528096347878604033727123",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=idaho-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=106941193163110167696426338043140728938381127310653153528096347878604033727123&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030422,
+        "p": 0.0005
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.0005
+      }
+    },
+    {
+      "state": "illinois",
+      "event_id": "57646",
+      "market_id": "630720",
+      "question": "Will the Democrats win the Illinois Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-illinois-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Illinois U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xdb9b47929435349bfc4f7a65e0ceb89d5cea388a87c4c6f10d0f736253ae0d76",
+      "yes_token_id": "3015477455071606958014729552697672689898195807324746948280693702257424620276",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=illinois-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=3015477455071606958014729552697672689898195807324746948280693702257424620276&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030420,
+        "p": 0.981
+      },
+      "last_point": {
+        "t": 1793116760,
+        "p": 0.9785
+      }
+    },
+    {
+      "state": "iowa",
+      "event_id": "57647",
+      "market_id": "630733",
+      "question": "Will the Democrats win the Iowa Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-iowa-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Iowa U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xd50c016598c499fceea10a1a714e48d9b4953487fe215daeaf916068fae722f1",
+      "yes_token_id": "90689690530039118737607894922148077480097700217322320781526913496162509181445",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=iowa-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=90689690530039118737607894922148077480097700217322320781526913496162509181445&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030422,
+        "p": 0.42
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.415
+      }
+    },
+    {
+      "state": "kansas",
+      "event_id": "57648",
+      "market_id": "630746",
+      "question": "Will the Democrats win the Kansas Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-kansas-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Kansas U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x460d3942d385cdeda20519c0c5ad804ae48dc18efc9a82e1f1be87a29e69adb3",
+      "yes_token_id": "75079868093228966915894372964099062660587490227046756021175661325867722540666",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=kansas-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=75079868093228966915894372964099062660587490227046756021175661325867722540666&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.375
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.385
+      }
+    },
+    {
+      "state": "kentucky",
+      "event_id": "57649",
+      "market_id": "630759",
+      "question": "Will the Democrats win the Kentucky Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-kentucky-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Kentucky U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xf27ea17046f54cfa5e7dda5c58f06a3f391f3ae6a3cfaddcda8c432c5afcf2dd",
+      "yes_token_id": "37649267567982889592011384409533519112993266261975620703097847510820818713285",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=kentucky-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=37649267567982889592011384409533519112993266261975620703097847510820818713285&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030420,
+        "p": 0.024
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.0255
+      }
+    },
+    {
+      "state": "louisiana",
+      "event_id": "59203",
+      "market_id": "634878",
+      "question": "Will the Democrats win the Louisiana Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-louisiana-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Louisiana U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x1bf5eb603d6bd74a11ba051d2cd8d7fff85100d0af19d6e9d91b29cef01f2c91",
+      "yes_token_id": "80536528552003281640741026890878925456783654983296822683495274364289350034456",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=louisiana-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=80536528552003281640741026890878925456783654983296822683495274364289350034456&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.08
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.095
+      }
+    },
+    {
+      "state": "maine",
+      "event_id": "57650",
+      "market_id": "630772",
+      "question": "Will the Democrats win the Maine Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-maine-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Maine U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c",
+      "yes_token_id": "7589880081658059374445882095611024032084645048848237404312287942463647821549",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=maine-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=7589880081658059374445882095611024032084645048848237404312287942463647821549&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030421,
+        "p": 0.605
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.615
+      }
+    },
+    {
+      "state": "massachusetts",
+      "event_id": "57655",
+      "market_id": "630790",
+      "question": "Will the Democrats win the Massachusetts Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-massachusetts-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Massachusetts U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x6f56cdf896a8cdb2552661dd7b3d54dab6ef418d5be0d8a96dea3f16cbf31632",
+      "yes_token_id": "37806907368043161074949113436745462734936336037202698916361016094424427186209",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=massachusetts-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=37806907368043161074949113436745462734936336037202698916361016094424427186209&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030420,
+        "p": 0.983
+      },
+      "last_point": {
+        "t": 1793116760,
+        "p": 0.984
+      }
+    },
+    {
+      "state": "michigan",
+      "event_id": "57658",
+      "market_id": "630805",
+      "question": "Will the Democrats win the Michigan Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-michigan-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Michigan U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xbfeb6d4cf3eab6071e204219b0647c8224d63a12778df467311b5f2a4b3a5bd4",
+      "yes_token_id": "71772627544132140586824126381855151743830987860593343955509593715269534710061",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=michigan-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=71772627544132140586824126381855151743830987860593343955509593715269534710061&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030421,
+        "p": 0.675
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.685
+      }
+    },
+    {
+      "state": "minnesota",
+      "event_id": "57659",
+      "market_id": "630818",
+      "question": "Will the Democrats win the Minnesota Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-minnesota-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Minnesota U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x44b642636473fb07f0c2319a1d25729a36134969076ffdbb8979cbfdda612b14",
+      "yes_token_id": "5210147086444382339849101722545511095151948730486562412029285471203011774407",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=minnesota-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=5210147086444382339849101722545511095151948730486562412029285471203011774407&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030422,
+        "p": 0.855
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.855
+      }
+    },
+    {
+      "state": "mississippi",
+      "event_id": "57678",
+      "market_id": "631017",
+      "question": "Will the Democrats win the Mississippi Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-mississippi-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Mississippi U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x8c9b8ad3a64088a06d45e0b296a9a836203bc7f3ef35d134c57abead446a8b72",
+      "yes_token_id": "77001639760095266374534198365421436593389036687975321536722226607654949914567",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=mississippi-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=77001639760095266374534198365421436593389036687975321536722226607654949914567&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030424,
+        "p": 0.135
+      },
+      "last_point": {
+        "t": 1793116763,
+        "p": 0.135
+      }
+    },
+    {
+      "state": "montana",
+      "event_id": "57660",
+      "market_id": "630831",
+      "question": "Will the Democrats win the Montana Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-montana-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Montana U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x1bbb01c67b1520c5db8e02c65b395176b7e2b43d16cc8f8810beb64d70f6e69b",
+      "yes_token_id": "88799262678230165893255813616837100962595819984760588859765042402182443138810",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=montana-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=88799262678230165893255813616837100962595819984760588859765042402182443138810&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.0035
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.0015
+      }
+    },
+    {
+      "state": "nebraska",
+      "event_id": "59204",
+      "market_id": "634891",
+      "question": "Will the Democrats win the Nebraska Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-nebraska-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Nebraska U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x12ac475399b12fd74917ccf0e29ce338eb4fc76c066cc8b56d01d2f9a2b17597",
+      "yes_token_id": "55269299240433422758148290868724152324629587438760275683104577693660207425448",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=nebraska-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=55269299240433422758148290868724152324629587438760275683104577693660207425448&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030423,
+        "p": 0.0005
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.0005
+      }
+    },
+    {
+      "state": "new-hampshire",
+      "event_id": "57661",
+      "market_id": "630844",
+      "question": "Will the Democrats win the New Hampshire Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-new-hampshire-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm New Hampshire U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xfc5c740e4617eb9908ceada7c91bfbe1cd41f172d703ef811d544e60a7a70bb5",
+      "yes_token_id": "82410058691149830741200014405570918770267839390767234397030380747995715352939",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=new-hampshire-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=82410058691149830741200014405570918770267839390767234397030380747995715352939&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.915
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.915
+      }
+    },
+    {
+      "state": "new-jersey",
+      "event_id": "57662",
+      "market_id": "630857",
+      "question": "Will the Democrats win the New Jersey Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-new-jersey-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm New Jersey U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xd059a400cfceb9720559a5a67f53aa94381da88fa2007af5ce30f75facf57953",
+      "yes_token_id": "57191420250913616150846676905047388827581537310894242160546701872955141155912",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=new-jersey-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=57191420250913616150846676905047388827581537310894242160546701872955141155912&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.982
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.9805
+      }
+    },
+    {
+      "state": "new-mexico",
+      "event_id": "57663",
+      "market_id": "630870",
+      "question": "Will the Democrats win the New Mexico Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-new-mexico-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm New Mexico U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x3ce6295fd9f1a6e2798a8a8a8845f69aca182b8cf35dc59db7203415cbe8d48e",
+      "yes_token_id": "86827974851753312617441915824618617861250657564707166327567168877893121374182",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=new-mexico-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=86827974851753312617441915824618617861250657564707166327567168877893121374182&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030421,
+        "p": 0.975
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.9775
+      }
+    },
+    {
+      "state": "north-carolina",
+      "event_id": "57664",
+      "market_id": "630883",
+      "question": "Will the Democrats win the North Carolina Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-north-carolina-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm North Carolina U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x129dbcb7d39ff8df5f0d7685a2db6400b5db37d3963914486fbb7fd2bc96a923",
+      "yes_token_id": "107151098936186723859677628536733880558851060002514795735761427447010628440047",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=north-carolina-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=107151098936186723859677628536733880558851060002514795735761427447010628440047&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030420,
+        "p": 0.9635
+      },
+      "last_point": {
+        "t": 1793116760,
+        "p": 0.97
+      }
+    },
+    {
+      "state": "oklahoma",
+      "event_id": "57679",
+      "market_id": "631030",
+      "question": "Will the Democrats win the Oklahoma Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-oklahoma-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Oklahoma U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x83337f7e7a080c796fea1192addc126b415f21ea534cbe2ba2b3af3483c08b88",
+      "yes_token_id": "112281295057865404870041957222562306206517476142557838682690649172966968734671",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=oklahoma-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=112281295057865404870041957222562306206517476142557838682690649172966968734671&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030422,
+        "p": 0.017
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.018
+      }
+    },
+    {
+      "state": "oregon",
+      "event_id": "57667",
+      "market_id": "630898",
+      "question": "Will the Democrats win the Oregon Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-oregon-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Oregon U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x4d8d13e33bec0960ea72b2631464f34fb7b96044eb86c16f65c069d118a5bdbc",
+      "yes_token_id": "2092757373218904768373533040846280132805161861393140519418262456097465213332",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=oregon-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=2092757373218904768373533040846280132805161861393140519418262456097465213332&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030424,
+        "p": 0.987
+      },
+      "last_point": {
+        "t": 1793116763,
+        "p": 0.987
+      }
+    },
+    {
+      "state": "rhode-island",
+      "event_id": "57668",
+      "market_id": "630911",
+      "question": "Will the Democrats win the Rhode Island Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-rhode-island-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Rhode Island U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xe9b5814b6b770008d8ed384c45d41703e648d9dce3cdf3d2d15108431d4d865f",
+      "yes_token_id": "77004273724753899183699441849597881417275931290950171679615354396048734034984",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=rhode-island-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=77004273724753899183699441849597881417275931290950171679615354396048734034984&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.977
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.9795
+      }
+    },
+    {
+      "state": "south-carolina",
+      "event_id": "57669",
+      "market_id": "630924",
+      "question": "Will the Democrats win the South Carolina Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-south-carolina-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm South Carolina U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x4de72138204727d2821bff847d8158819ab5b591db1b5b263676126cbb3a0430",
+      "yes_token_id": "30718966535311015751929217398361750334834655110246828806892843311659716192347",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=south-carolina-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=30718966535311015751929217398361750334834655110246828806892843311659716192347&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030423,
+        "p": 0.215
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.22
+      }
+    },
+    {
+      "state": "south-dakota",
+      "event_id": "57670",
+      "market_id": "630937",
+      "question": "Will the Democrats win the South Dakota Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-south-dakota-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm South Dakota U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xf4f5714f7e70dda23fcbe21b9de67060cd6ab7a8a972686ff8495e45059ae531",
+      "yes_token_id": "67967023811721834738685695249992484419619114809767608640505747182577663027691",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=south-dakota-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=67967023811721834738685695249992484419619114809767608640505747182577663027691&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030422,
+        "p": 0.0015
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.0015
+      }
+    },
+    {
+      "state": "tennessee",
+      "event_id": "57671",
+      "market_id": "630950",
+      "question": "Will the Democrats win the Tennessee Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-tennessee-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Tennessee U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xa0af1b2ca6a3251cad3845f8172febb2182cd7a60744cc9cb685c626e595d0da",
+      "yes_token_id": "109770398277480657132311708823042764648778271467537669934185093015733099277755",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=tennessee-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=109770398277480657132311708823042764648778271467537669934185093015733099277755&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030421,
+        "p": 0.0405
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.036
+      }
+    },
+    {
+      "state": "texas",
+      "event_id": "57672",
+      "market_id": "630963",
+      "question": "Will the Democrats win the Texas Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-texas-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Texas U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x34918035a590555ba1fb1d6a019d766ab6e557d63e7f3140b63b4550eee7f417",
+      "yes_token_id": "15290572385458522370285732869432740297199321382471116558439914335588167718663",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=texas-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=15290572385458522370285732869432740297199321382471116558439914335588167718663&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030422,
+        "p": 0.635
+      },
+      "last_point": {
+        "t": 1793116762,
+        "p": 0.675
+      }
+    },
+    {
+      "state": "virginia",
+      "event_id": "57673",
+      "market_id": "630976",
+      "question": "Will the Democrats win the Virginia Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-virginia-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Virginia U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x6710d045eb7bceb5467d0e2cf1084f353ab9eff53f627d33589e8bcbe4851162",
+      "yes_token_id": "103672405579571940023321290271521195736672061427193452636021280058761450574865",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=virginia-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=103672405579571940023321290271521195736672061427193452636021280058761450574865&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030425,
+        "p": 0.983
+      },
+      "last_point": {
+        "t": 1793116764,
+        "p": 0.9845
+      }
+    },
+    {
+      "state": "west-virginia",
+      "event_id": "57674",
+      "market_id": "630989",
+      "question": "Will the Democrats win the West Virginia Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-west-virginia-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm West Virginia U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0xe109380d49786b25c8c20ca88bfbf5ffabbe0a91a25a9d8795312d5a9701f998",
+      "yes_token_id": "110692470670299760609405767524469998656804613573367102042492015567399413436772",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=west-virginia-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=110692470670299760609405767524469998656804613573367102042492015567399413436772&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030421,
+        "p": 0.0165
+      },
+      "last_point": {
+        "t": 1793116761,
+        "p": 0.021
+      }
+    },
+    {
+      "state": "wyoming",
+      "event_id": "57675",
+      "market_id": "631002",
+      "question": "Will the Democrats win the Wyoming Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-wyoming-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 midterm Wyoming U.S. Senate election, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x4b025f45ecb861a81d74f472acd662f10553b18fa0ad71de7d5391bf2ba068ed",
+      "yes_token_id": "49797779751182114244550178900838522175054943127409025738411962628574218037267",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=wyoming-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=49797779751182114244550178900838522175054943127409025738411962628574218037267&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030419,
+        "p": 0.0155
+      },
+      "last_point": {
+        "t": 1793116760,
+        "p": 0.015
+      }
+    },
+    {
+      "state": "florida",
+      "event_id": "57681",
+      "market_id": "631044",
+      "question": "Will the Democrats win the Florida Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-florida-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 Florida U.S. Senate special election currently scheduled for November 3, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x0465cd005a54781e052b679e2c42c7ae5b772490fdda54316f157bf537536456",
+      "yes_token_id": "109815773012907461372639157658293071578555374097742562684476865021743386609433",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=florida-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=109815773012907461372639157658293071578555374097742562684476865021743386609433&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030420,
+        "p": 0.085
+      },
+      "last_point": {
+        "t": 1793116760,
+        "p": 0.1
+      }
+    },
+    {
+      "state": "ohio",
+      "event_id": "57682",
+      "market_id": "631057",
+      "question": "Will the Democrats win the Ohio Senate race in 2026?",
+      "slug": "will-the-democrats-win-the-ohio-senate-race-in-2026",
+      "description": "This market will resolve according to the winner of the 2026 Ohio U.S. Senate special election currently scheduled for November 3, inclusive of any run-offs.\n\nA candidate shall be considered to represent a party in the event that he or she is the nominee of the party in question. Candidates other than the Democratic or Republican nominee (e.g., Greens, Libertarian, independent) may be added at a later date.\n\nCandidates who run as independents will not be encompassed by the \u201cDemocrat\u201d or \u201cRepublican\u201d options regardless of any affiliation they may have with the party.\n\nThe candidates may be named in the contract for the convenience of traders. In the event that any named candidate is replaced as the nominee of their respective party prior to election day, the name in the contract will be updated and the market will resolve based on the replacement nominee of the party.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race in this state for the same candidate, this market will resolve based on the official certification.",
+      "condition_id": "0x968a1a79e001d49fa3ee1429e3b95eb01797587740f86d4e6becf3ab1b275bfb",
+      "yes_token_id": "83018072688154066292491996133599479395547801317505487833443670253228061205312",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "closed": true,
+      "resolution_status": "resolved",
+      "discovery_url": "https://gamma-api.polymarket.com/events?slug=ohio-senate-election-winner",
+      "history_url": "https://clob.polymarket.com/prices-history?market=83018072688154066292491996133599479395547801317505487833443670253228061205312&startTs=1793030400&endTs=1793116800&fidelity=1",
+      "history_error": null,
+      "history_count": 1414,
+      "valid_count": 1414,
+      "first_point": {
+        "t": 1793030419,
+        "p": 0.675
+      },
+      "last_point": {
+        "t": 1793116760,
+        "p": 0.695
+      }
+    }
+  ],
+  "other": {
+    "kalshi_elections_series": {
+      "url": "https://external-api.kalshi.com/trade-api/v2/series?category=Elections",
+      "data": {
+        "series_returned": 2682,
+        "selected_series": [
+          {
+            "ticker": "SENATEFLS",
+            "title": "Special Senate election in Florida"
+          },
+          {
+            "ticker": "SENATENC",
+            "title": "North Carolina Senate race"
+          },
+          {
+            "ticker": "SENATEOHS",
+            "title": "Special Senate election in Ohio"
+          },
+          {
+            "ticker": "KXAKSENATE",
+            "title": "Who will win the Alaska Senate race?"
+          }
+        ]
+      }
+    },
+    "kalshi_nc": {
+      "url": "https://external-api.kalshi.com/trade-api/v2/markets?series_ticker=SENATENC&limit=100",
+      "data": {
+        "cursor": "",
+        "markets": [
+          {
+            "can_close_early": true,
+            "close_time": "2029-11-07T15:00:00Z",
+            "created_time": "2025-07-14T18:34:26.428603Z",
+            "custom_strike": {
+              "political_party": "9244ed4c-9dfd-45cc-8211-996dc902f315"
+            },
+            "early_close_condition": "This market will close early following the swearing in of the Senator for the seat in question.",
+            "event_ticker": "SENATENC-28",
+            "exchange_index": 0,
+            "expected_expiration_time": "2029-01-04T15:00:00Z",
+            "expiration_value": "",
+            "last_price_dollars": "0.2900",
+            "latest_expiration_time": "2029-11-07T15:00:00Z",
+            "market_type": "binary",
+            "no_ask_dollars": "0.7100",
+            "no_bid_dollars": "0.7000",
+            "no_sub_title": "Republican party",
+            "notional_value_dollars": "1.0000",
+            "occurrence_datetime": "2029-01-03T15:00:00Z",
+            "open_interest_fp": "13263.64",
+            "open_time": "2025-07-15T14:00:00Z",
+            "previous_price_dollars": "0.3000",
+            "previous_yes_ask_dollars": "0.3000",
+            "previous_yes_bid_dollars": "0.2900",
+            "price_level_structure": "tapered_deci_cent",
+            "price_ranges": [
+              {
+                "end": "0.1000",
+                "start": "0.0000",
+                "step": "0.0010"
+              },
+              {
+                "end": "0.9000",
+                "start": "0.1000",
+                "step": "0.0100"
+              },
+              {
+                "end": "1.0000",
+                "start": "0.9000",
+                "step": "0.0010"
+              }
+            ],
+            "result": "",
+            "rules_primary": "If a representative of the Republican party is sworn in as a Senator of North Carolina for the term beginning in 2029, then the market resolves to Yes.",
+            "rules_secondary": "",
+            "settlement_bounds_type": "default",
+            "settlement_timer_seconds": 1800,
+            "status": "active",
+            "strike_type": "structured",
+            "subtitle": ":: Current incumbent: Ted Budd",
+            "ticker": "SENATENC-28-R",
+            "title": "Will Republicans win the Senate race in North Carolina?",
+            "updated_time": "2026-11-30T23:29:49.612098Z",
+            "volume_24h_fp": "4.00",
+            "volume_fp": "45918.41",
+            "yes_ask_dollars": "0.3000",
+            "yes_ask_size_fp": "46.22",
+            "yes_bid_dollars": "0.2900",
+            "yes_bid_size_fp": "26.00",
+            "yes_sub_title": "Republican party"
+          },
+          {
+            "can_close_early": true,
+            "close_time": "2029-11-07T15:00:00Z",
+            "created_time": "2025-07-14T18:34:26.428603Z",
+            "custom_strike": {
+              "political_party": "57fa2293-3102-463b-9087-68cd9f6da0a6"
+            },
+            "early_close_condition": "This market will close early following the swearing in of the Senator for the seat in question.",
+            "event_ticker": "SENATENC-28",
+            "exchange_index": 0,
+            "expected_expiration_time": "2029-01-04T15:00:00Z",
+            "expiration_value": "",
+            "last_price_dollars": "0.6700",
+            "latest_expiration_time": "2029-11-07T15:00:00Z",
+            "market_type": "binary",
+            "no_ask_dollars": "0.3300",
+            "no_bid_dollars": "0.3100",
+            "no_sub_title": "Democratic party",
+            "notional_value_dollars": "1.0000",
+            "occurrence_datetime": "2029-01-03T15:00:00Z",
+            "open_interest_fp": "7435.10",
+            "open_time": "2025-07-15T14:00:00Z",
+            "previous_price_dollars": "0.6700",
+            "previous_yes_ask_dollars": "0.6900",
+            "previous_yes_bid_dollars": "0.6700",
+            "price_level_structure": "tapered_deci_cent",
+            "price_ranges": [
+              {
+                "end": "0.1000",
+                "start": "0.0000",
+                "step": "0.0010"
+              },
+              {
+                "end": "0.9000",
+                "start": "0.1000",
+                "step": "0.0100"
+              },
+              {
+                "end": "1.0000",
+                "start": "0.9000",
+                "step": "0.0010"
+              }
+            ],
+            "result": "",
+            "rules_primary": "If a representative of the Democratic party is sworn in as a Senator of North Carolina for the term beginning in 2029, then the market resolves to Yes.",
+            "rules_secondary": "",
+            "settlement_bounds_type": "default",
+            "settlement_timer_seconds": 1800,
+            "status": "active",
+            "strike_type": "structured",
+            "subtitle": "::",
+            "ticker": "SENATENC-28-D",
+            "title": "Will Democratics win the Senate race in North Carolina?",
+            "updated_time": "2026-11-30T23:29:49.612098Z",
+            "volume_24h_fp": "2.70",
+            "volume_fp": "41438.15",
+            "yes_ask_dollars": "0.6900",
+            "yes_ask_size_fp": "59.74",
+            "yes_bid_dollars": "0.6700",
+            "yes_bid_size_fp": "9904.07",
+            "yes_sub_title": "Democratic party"
+          },
+          {
+            "can_close_early": true,
+            "close_time": "2026-11-04T01:31:36Z",
+            "created_time": "2024-12-03T05:18:44.47224Z",
+            "custom_strike": {
+              "political_party": "9244ed4c-9dfd-45cc-8211-996dc902f315",
+              "politician": "7a9c5b38-b9df-4c29-8440-44e1826fe6a3"
+            },
+            "early_close_condition": "This market will close early following the swearing in of the Senator for the seat in question.",
+            "event_ticker": "SENATENC-26",
+            "exchange_index": 0,
+            "expected_expiration_time": "2027-01-04T15:00:00Z",
+            "expiration_value": "Roy Cooper",
+            "last_price_dollars": "0.0020",
+            "latest_expiration_time": "2027-11-03T15:00:00Z",
+            "market_type": "binary",
+            "no_ask_dollars": "1.0000",
+            "no_bid_dollars": "0.0000",
+            "no_sub_title": "Michael Whatley",
+            "notional_value_dollars": "1.0000",
+            "occurrence_datetime": "2026-11-04T01:15:29.729Z",
+            "open_interest_fp": "3342883.24",
+            "open_time": "2024-12-03T15:00:00Z",
+            "previous_price_dollars": "0.0020",
+            "previous_yes_ask_dollars": "1.0000",
+            "previous_yes_bid_dollars": "0.0000",
+            "price_level_structure": "tapered_deci_cent",
+            "price_ranges": [
+              {
+                "end": "0.1000",
+                "start": "0.0000",
+                "step": "0.0010"
+              },
+              {
+                "end": "0.9000",
+                "start": "0.1000",
+                "step": "0.0100"
+              },
+              {
+                "end": "1.0000",
+                "start": "0.9000",
+                "step": "0.0010"
+              }
+            ],
+            "result": "no",
+            "rules_primary": "If a representative of the Republican party is sworn in as a Senator of North Carolina for the term beginning in 2027, then the market resolves to Yes.",
+            "rules_secondary": "This market is eligible for accelerated determination after a consensus of media organizations project the winner. See full rules for details.",
+            "settlement_bounds_type": "default",
+            "settlement_timer_seconds": 1800,
+            "settlement_ts": "2026-11-04T02:01:40.729698Z",
+            "settlement_value_dollars": "0.0000",
+            "status": "finalized",
+            "strike_type": "structured",
+            "subtitle": "Republican party:: Republican party",
+            "ticker": "SENATENC-26-R",
+            "title": "Will Republicans win the Senate race in North Carolina?",
+            "updated_time": "2026-11-04T02:01:40.907411Z",
+            "volume_24h_fp": "0.00",
+            "volume_fp": "5311147.84",
+            "yes_ask_dollars": "1.0000",
+            "yes_ask_size_fp": "0.00",
+            "yes_bid_dollars": "0.0000",
+            "yes_bid_size_fp": "0.00",
+            "yes_sub_title": "Michael Whatley"
+          },
+          {
+            "can_close_early": true,
+            "close_time": "2026-11-04T01:31:36Z",
+            "created_time": "2024-12-03T05:18:44.47224Z",
+            "custom_strike": {
+              "political_party": "57fa2293-3102-463b-9087-68cd9f6da0a6",
+              "politician": "7fb9b20b-8d35-441b-a0ef-a5c423865eb0"
+            },
+            "early_close_condition": "This market will close early following the swearing in of the Senator for the seat in question.",
+            "event_ticker": "SENATENC-26",
+            "exchange_index": 0,
+            "expected_expiration_time": "2027-01-04T15:00:00Z",
+            "expiration_value": "Roy Cooper",
+            "last_price_dollars": "0.9980",
+            "latest_expiration_time": "2027-11-03T15:00:00Z",
+            "market_type": "binary",
+            "no_ask_dollars": "1.0000",
+            "no_bid_dollars": "0.0000",
+            "no_sub_title": "Roy Cooper",
+            "notional_value_dollars": "1.0000",
+            "occurrence_datetime": "2026-11-04T01:15:29.729Z",
+            "open_interest_fp": "1882670.96",
+            "open_time": "2024-12-03T15:00:00Z",
+            "previous_price_dollars": "0.9980",
+            "previous_yes_ask_dollars": "1.0000",
+            "previous_yes_bid_dollars": "0.0000",
+            "price_level_structure": "tapered_deci_cent",
+            "price_ranges": [
+              {
+                "end": "0.1000",
+                "start": "0.0000",
+                "step": "0.0010"
+              },
+              {
+                "end": "0.9000",
+                "start": "0.1000",
+                "step": "0.0100"
+              },
+              {
+                "end": "1.0000",
+                "start": "0.9000",
+                "step": "0.0010"
+              }
+            ],
+            "result": "yes",
+            "rules_primary": "If a representative of the Democratic party is sworn in as a Senator of North Carolina for the term beginning in 2027, then the market resolves to Yes.",
+            "rules_secondary": "This market is eligible for accelerated determination after a consensus of media organizations project the winner. See full rules for details.",
+            "settlement_bounds_type": "default",
+            "settlement_timer_seconds": 1800,
+            "settlement_ts": "2026-11-04T02:01:40.729698Z",
+            "settlement_value_dollars": "1.0000",
+            "status": "finalized",
+            "strike_type": "structured",
+            "subtitle": "Democratic party:: Democratic party",
+            "ticker": "SENATENC-26-D",
+            "title": "Will Democratics win the Senate race in North Carolina?",
+            "updated_time": "2026-11-04T02:01:40.907411Z",
+            "volume_24h_fp": "0.00",
+            "volume_fp": "2384616.73",
+            "yes_ask_dollars": "1.0000",
+            "yes_ask_size_fp": "0.00",
+            "yes_bid_dollars": "0.0000",
+            "yes_bid_size_fp": "0.00",
+            "yes_sub_title": "Roy Cooper"
+          }
+        ]
+      }
+    },
+    "kalshi_nc_kx": {
+      "url": "https://external-api.kalshi.com/trade-api/v2/markets?series_ticker=KXSENATENC&limit=100",
+      "data": {
+        "cursor": "",
+        "markets": []
+      }
+    },
+    "census_2024_education": {
+      "url": "https://api.census.gov/data/2024/acs/acs1?get=NAME,B15003_001E,B15003_022E,B15003_023E,B15003_024E,B15003_025E&for=state:*",
+      "data": {
+        "content_type": "text/html",
+        "bytes": 8764,
+        "sample": "<html style=\"font-size: 14px;\">\n\n<head>\n    <title>Missing Key</title>\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"fa"
+      }
+    },
+    "fred_nc_unemployment": {
+      "url": "https://fred.stlouisfed.org/graph/?g=0&cosd=2025-09-01&coed=2026-09-30&id=NCUR",
+      "error": "The read operation timed out"
+    },
+    "fec_2024": {
+      "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2024.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "fec_2022": {
+      "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2022.xlsx",
+      "data": {
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "bytes": 3179722,
+        "sample": "PK\u0003\u0004\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000\ufffd\u00c2C\ufffd\u0001\u0000\u0000&\r\u0000\u0000\u0013\u0000\b\u0002[Content_Types].xml \ufffd\u0004\u0002(\ufffd\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "senate_metadata": {
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/PEJ5QU",
+      "data": {
+        "status": "OK",
+        "data": {
+          "id": 3072248,
+          "identifier": "DVN/PEJ5QU",
+          "persistentUrl": "https://doi.org/10.7910/DVN/PEJ5QU",
+          "protocol": "doi",
+          "authority": "10.7910",
+          "separator": "/",
+          "publisher": "Harvard Dataverse",
+          "publicationDate": "2017-11-01",
+          "storageIdentifier": "s3://10.7910/DVN/PEJ5QU",
+          "effectiveDatasetFileCountLimit": 1000,
+          "datasetFileUploadsAvailable": 987,
+          "datasetType": "dataset",
+          "locks": [],
+          "latestVersion": {
+            "id": 730907,
+            "datasetId": 3072248,
+            "datasetPersistentId": "doi:10.7910/DVN/PEJ5QU",
+            "datasetType": "dataset",
+            "storageIdentifier": "s3://10.7910/DVN/PEJ5QU",
+            "versionNumber": 8,
+            "internalVersionNumber": 8,
+            "versionMinorNumber": 0,
+            "versionState": "RELEASED",
+            "latestVersionPublishingState": "RELEASED",
+            "UNF": "UNF:6:jRgjMTzXKaB+psjQ9tTqMQ==",
+            "lastUpdateTime": "2026-05-11T16:13:52Z",
+            "releaseTime": "2026-05-11T16:13:52Z",
+            "createTime": "2026-05-11T16:09:11Z",
+            "publicationDate": "2017-11-01",
+            "citationDate": "2017-11-01",
+            "effectiveDatasetFileCountLimit": 1000,
+            "datasetFileUploadsAvailable": 987,
+            "license": {
+              "name": "CC0 1.0",
+              "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+              "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+              "rightsIdentifier": "CC0-1.0",
+              "rightsIdentifierScheme": "SPDX",
+              "schemeUri": "https://spdx.org/licenses/",
+              "languageCode": "en"
+            },
+            "fileAccessRequest": false,
+            "metadataBlocks": {
+              "citation": {
+                "displayName": "Citation Metadata",
+                "name": "citation",
+                "fields": [
+                  {
+                    "typeName": "title",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "U.S. Senate statewide 1976\u20132024"
+                  },
+                  {
+                    "typeName": "author",
+                    "multiple": true,
+                    "typeClass": "compound",
+                    "value": [
+                      {
+                        "authorName": {
+                          "typeName": "authorName",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "MIT Election Data and Science Lab"
+                        },
+                        "authorAffiliation": {
+                          "typeName": "authorAffiliation",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "Massachusetts Institute of Technology"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "typeName": "datasetContact",
+                    "multiple": true,
+                    "typeClass": "compound",
+                    "value": [
+                      {
+                        "datasetContactName": {
+                          "typeName": "datasetContactName",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "Zayne Sember"
+                        },
+                        "datasetContactAffiliation": {
+                          "typeName": "datasetContactAffiliation",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "Massachusetts Institute of Technology"
+                        },
+                        "datasetContactEmail": {
+                          "typeName": "datasetContactEmail",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "zayne@mit.edu"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "typeName": "dsDescription",
+                    "multiple": true,
+                    "typeClass": "compound",
+                    "value": [
+                      {
+                        "dsDescriptionValue": {
+                          "typeName": "dsDescriptionValue",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "This data file contains constituency (state-level) returns for elections to the U.S. Senate from 1976 to 2024."
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "typeName": "subject",
+                    "multiple": true,
+                    "typeClass": "controlledVocabulary",
+                    "value": [
+                      "Social Sciences"
+                    ]
+                  },
+                  {
+                    "typeName": "keyword",
+                    "multiple": true,
+                    "typeClass": "compound",
+                    "value": [
+                      {
+                        "keywordValue": {
+                          "typeName": "keywordValue",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "Elections"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "typeName": "topicClassification",
+                    "multiple": true,
+                    "typeClass": "compound",
+                    "value": [
+                      {
+                        "topicClassValue": {
+                          "typeName": "topicClassValue",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "Election Returns"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "typeName": "producer",
+                    "multiple": true,
+                    "typeClass": "compound",
+                    "value": [
+                      {
+                        "producerName": {
+                          "typeName": "producerName",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "MIT Election Data and Science Lab"
+                        },
+                        "producerAffiliation": {
+                          "typeName": "producerAffiliation",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "Massachusetts Institute of Technology"
+                        },
+                        "producerAbbreviation": {
+                          "typeName": "producerAbbreviation",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "MEDSL"
+                        },
+                        "producerURL": {
+                          "typeName": "producerURL",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "http://electionlab.mit.edu"
+                        },
+                        "producerLogoURL": {
+                          "typeName": "producerLogoURL",
+                          "multiple": false,
+                          "typeClass": "primitive",
+                          "value": "http://electionlab.mit.edu/sites/default/files/medsl-web-large-off_0.png"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "typeName": "depositor",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Agadjanian, Alexander"
+                  },
+                  {
+                    "typeName": "dateOfDeposit",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "2019-04-24"
+                  },
+                  {
+                    "typeName": "relatedDatasets",
+                    "multiple": true,
+                    "typeClass": "primitive",
+                    "value": [
+                      "U.S. House 1976\u20132024",
+                      "U.S. President 1976\u20132024"
+                    ]
+                  }
+                ]
+              }
+            },
+            "files": [
+              {
+                "description": "Elections returns data for US Senate at the statewide level ",
+                "label": "1976-2024-senate-state.tab",
+                "restricted": false,
+                "version": 3,
+                "datasetVersionId": 730907,
+                "dataFile": {
+                  "id": 13887039,
+                  "persistentId": "",
+                  "filename": "1976-2024-senate-state.tab",
+                  "contentType": "text/tab-separated-values",
+                  "friendlyType": "Tab-Delimited",
+                  "filesize": 632787,
+                  "description": "Elections returns data for US Senate at the statewide level ",
+                  "storageIdentifier": "s3://dvn-cloud-iqss:19e17cc9bc2-05615a632744",
+                  "originalFileFormat": "text/comma-separated-values",
+                  "originalFormatLabel": "Comma Separated Values",
+                  "originalFileSize": 530501,
+                  "originalFileName": "1976-2024-senate-state.csv",
+                  "UNF": "UNF:6:8pPjAP/qwUVxFPfsQKVAEQ==",
+                  "rootDataFileId": 4300300,
+                  "previousDataFileId": 7609736,
+                  "md5": "0f8b51cf0f77a2ef0bff992f7a64d1b4",
+                  "checksum": {
+                    "type": "MD5",
+                    "value": "0f8b51cf0f77a2ef0bff992f7a64d1b4"
+                  },
+                  "tabularData": true,
+                  "creationDate": "2026-05-11",
+                  "publicationDate": "2026-05-11",
+                  "lastUpdateTime": "2026-05-11T16:13:52Z",
+                  "fileAccessRequest": false
+                }
+              },
+              {
+                "description": "Codebook for the Senate elections returns data ",
+                "label": "codebook-us-senate-1976\u20132024.md",
+                "restricted": false,
+                "version": 2,
+                "datasetVersionId": 730907,
+                "dataFile": {
+                  "id": 6708560,
+                  "persistentId": "",
+                  "filename": "codebook-us-senate-1976\u20132024.md",
+                  "contentType": "text/markdown",
+                  "friendlyType": "Markdown Text",
+                  "filesize": 3700,
+                  "description": "Codebook for the Senate elections returns data ",
+                  "storageIdentifier": "s3://dvn-cloud:184768e8ea4-63ccb628a42d",
+                  "rootDataFileId": 4300299,
+                  "previousDataFileId": 4300299,
+                  "md5": "1cab4bc42b0ca632223b9b9a90c65f30",
+                  "checksum": {
+                    "type": "MD5",
+                    "value": "1cab4bc42b0ca632223b9b9a90c65f30"
+                  },
+                  "tabularData": false,
+                  "creationDate": "2022-11-14",
+                  "publicationDate": "2022-11-14",
+                  "lastUpdateTime": "2026-05-11T16:13:52Z",
+                  "fileAccessRequest": false
+                }
+              },
+              {
+                "description": "sources for elections data",
+                "label": "sources-senate.tab",
+                "restricted": false,
+                "version": 1,
+                "datasetVersionId": 730907,
+                "dataFile": {
+                  "id": 4304792,
+                  "persistentId": "",
+                  "filename": "sources-senate.tab",
+                  "contentType": "text/tab-separated-values",
+                  "friendlyType": "Tab-Delimited",
+                  "filesize": 3354,
+                  "description": "sources for elections data",
+                  "storageIdentifier": "s3://dvn-cloud:1771b2e25b0-43d511c60ed0",
+                  "originalFileFormat": "text/csv",
+                  "originalFormatLabel": "Comma Separated Values",
+                  "originalFileSize": 3049,
+                  "originalFileName": "sources-senate.csv",
+                  "UNF": "UNF:6:WQS80Bdy/Qvmkl5dtuoF0Q==",
+                  "rootDataFileId": -1,
+                  "md5": "d92c44441367c4acda59e8779dc62155",
+                  "checksum": {
+                    "type": "MD5",
+                    "value": "d92c44441367c4acda59e8779dc62155"
+                  },
+                  "tabularData": true,
+                  "creationDate": "2021-01-19",
+                  "publicationDate": "2022-11-14",
+                  "lastUpdateTime": "2026-05-11T16:13:52Z",
+                  "fileAccessRequest": false
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "kalshi_cutoff": {
+      "url": "https://external-api.kalshi.com/trade-api/v2/historical/cutoff",
+      "data": {
+        "market_positions_last_updated_ts": "2026-10-02T00:00:00Z",
+        "market_settled_ts": "2026-10-02T00:00:00Z",
+        "orders_updated_ts": "2026-11-17T00:00:00Z",
+        "trades_created_ts": "2026-10-02T00:00:00Z"
+      }
+    }
+  }
+}

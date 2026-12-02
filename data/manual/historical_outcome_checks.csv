@@ -1,0 +1,6 @@
+state,election_year,democratic_win,source_url,source_locator,check_scope
+WV,2018,1,https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf,PDF pages 38-39 Manchin 290510 Morrisey 271113,Binary outcome only; retain MEDSL provisional vote counts as such
+SD,2020,0,https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf,PDF page 86 Rounds 276232 Ahlers 143987,Binary outcome and both vote totals
+MO,2022,0,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2022GeneralElection.pdf,US Senator Schmitt 1146966 Valentine 872694,Binary outcome only; retain MEDSL provisional vote counts as such
+AZ,2024,1,https://www.govinfo.gov/content/pkg/CREC-2025-01-03-v171/html/CREC-2025-01-03-pt1-PgS1-4.htm,Arizona Certificate of Election for Six-Year Term signed November 25 2024,Binary outcome only; retain MEDSL provisional vote counts as such
+WA,2024,1,https://results.vote.wa.gov/results/20241105/us-senator.html,US Senator Cantwell 2252577 Garcia 1549187,Binary outcome and both vote totals

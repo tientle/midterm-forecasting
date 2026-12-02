@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "fixed_on": "2026-12-01",
+  "research_question": "Could a simple statistical model using state-level political and economic fundamentals have produced more accurate forecasts than prediction markets in the 2026 U.S. Senate elections?",
+  "target": "Democratic Party nominee wins the eligible U.S. Senate general election",
+  "years": [2010, 2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026],
+  "cutoff": {"days_before_election": 7, "hour_local": 12, "timezone": "America/New_York", "max_market_observation_age_hours": 24},
+  "eligibility": {
+    "regular_elections_only": true,
+    "require_democratic_and_republican_nominees": true,
+    "exclude_general_runoff_systems": true,
+    "exclude_ranked_choice": true,
+    "exclude_jungle_elections": true,
+    "require_verified_official_test_outcome": true,
+    "third_party_candidates": "allowed; independent winners are Y=0 regardless of caucus",
+    "no_exclusions_based_on": ["forecast_error", "vote_margin", "winner_party", "market_competitiveness"]
+  },
+  "features": ["previous_presidential_margin", "democratic_incumbent_running", "republican_incumbent_running", "president_democrat", "is_midterm", "unemployment_rate_change"],
+  "historically_validated_candidate_feature": "president_democrat_x_midterm",
+  "interaction_selection_status": "not_evaluated; historical validation only in a later authorized phase",
+  "optional_feature": "pct_bachelors_degree",
+  "education_included": false,
+  "splits": {"train": [2010, 2012, 2014, 2016, 2018, 2020], "validation": [2022, 2024], "test": [2026]},
+  "market_platform": "Polymarket",
+  "primary_metric": "Brier score",
+  "model_training_authorized": false,
+  "website_development_authorized": false
+}

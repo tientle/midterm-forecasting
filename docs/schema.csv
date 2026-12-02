@@ -1,0 +1,56 @@
+field,type,role,unit,definition
+race_id,string,identifier or provenance or audit,,race id
+state,string,identifier or provenance or audit,,state
+state_name,string,identifier or provenance or audit,,state name
+state_fips,string,identifier or provenance or audit,,state fips
+senate_class,nullable integer,identifier or provenance or audit,,senate class
+election_year,nullable integer,identifier or provenance or audit,,election year
+election_date,date,identifier or provenance or audit,,election date
+forecast_cutoff,datetime,identifier or provenance or audit,ISO8601 UTC,Election day minus seven calendar days at noon America/New_York
+split,string,identifier or provenance or audit,,split
+is_special_election,nullable integer,identifier or provenance or audit,,is special election
+democratic_candidate,string,identifier or provenance or audit,,democratic candidate
+republican_candidate,string,identifier or provenance or audit,,republican candidate
+previous_presidential_year,nullable integer,identifier or provenance or audit,,previous presidential year
+previous_presidential_margin,float,feature,percentage points,100*(D-R)/(D+R) in latest strictly prior presidential election
+presidential_result_known_by,date,identifier or provenance or audit,ISO8601,Conservative January 20 availability bound; NOT a measured publication date
+president_democrat,integer,feature,0/1,Sitting Democratic president=1; Republican=0
+is_midterm,integer,feature,0/1,Midterm cycle=1; presidential cycle=0
+president_democrat_x_midterm,integer,candidate interaction,0/1,"Product of president_democrat and is_midterm; candidate, not yet selected"
+incumbent_name,string,identifier or provenance or audit,,incumbent name
+incumbent_party,string,identifier or provenance or audit,,incumbent party
+incumbent_bioguide,string,identifier or provenance or audit,,incumbent bioguide
+incumbent_term_start,date,identifier or provenance or audit,,incumbent term start
+incumbent_term_end,date,identifier or provenance or audit,,incumbent term end
+incumbent_match_status,string,identifier or provenance or audit,,incumbent match status
+incumbent_candidate_name,string,identifier or provenance or audit,,incumbent candidate name
+democratic_incumbent_running,integer,feature,0/1,Serving Democratic incumbent for this seat is on general ballot at cutoff
+republican_incumbent_running,integer,feature,0/1,Serving Republican incumbent for this seat is on general ballot at cutoff
+unemployment_rate,nullable float,identifier or provenance or audit,,unemployment rate
+unemployment_rate_previous_year,nullable float,identifier or provenance or audit,,unemployment rate previous year
+unemployment_rate_change,float,feature,percentage points,"September rate minus prior September rate, same archived pre-cutoff release"
+unemployment_reference_month,string,identifier or provenance or audit,,unemployment reference month
+unemployment_release_date,date,identifier or provenance or audit,ISO8601,Publication date of archived BLS LAUS release
+unemployment_source_url,string,identifier or provenance or audit,,unemployment source url
+unemployment_vintage,string,identifier or provenance or audit,,unemployment vintage
+democratic_votes,nullable integer,outcome,,democratic votes
+republican_votes,nullable integer,outcome,,republican votes
+democratic_win,nullable integer,outcome,0/1,Democrat wins=1; any other winner=0; blank until final official test evidence
+winner,string,outcome,,winner
+result_status,string,identifier or provenance or audit,,result status
+result_source,string,identifier or provenance or audit,,result source
+market_id,string,benchmark,,market id
+market_probability,nullable float,benchmark,0 to 1,Last pre-cutoff Yes-token CLOB API price; age at most 24 hours
+market_timestamp,datetime,benchmark,,market timestamp
+market_token_id,string,benchmark,,market token id
+market_match_status,string,benchmark,,market match status
+market_price_type,string,benchmark,,market price type
+missing_core_features,string,identifier or provenance or audit,,missing core features
+feature_complete,nullable integer,identifier or provenance or audit,,feature complete
+official_source_checked,integer,identifier or provenance or audit,0/1,Result source present; historical MEDSL is compiled source evidence
+outcome_final_verified,integer,identifier or provenance or audit,0/1,Compiled/cross-checked historical target or final official test publication
+matched_test_ready,integer,identifier or provenance or audit,0/1,"Per-row features, matching contract and final official outcome available; not permission for partial-test evaluation"
+outcome_crosscheck_source,string,identifier or provenance or audit,,outcome crosscheck source
+source_locator,string,identifier or provenance or audit,,source locator
+certification_date,nullable date,identifier or provenance or audit,ISO8601,Separately established certification date; blank means unknown
+provisional_democratic_win,nullable integer,outcome,0/1,Leader from available official-source counts; also includes final test records

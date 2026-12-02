@@ -1,0 +1,1309 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/al.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/al.csv",
+    "retrieved_at": "2026-12-02T02:59:19.634939+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 66680,
+    "sha256": "52d52775aed74679de40dd7e69b4c1e28b518fd4df4429a9d8233388e1ade560",
+    "local_path": "data/raw/discovery/al.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ar.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ar.csv",
+    "retrieved_at": "2026-12-02T02:59:19.733572+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1528137,
+    "sha256": "89a8f5f5215208ad5636360a3e1cf7b6781775f26fa5ea83f44a402d48ee75a8",
+    "local_path": "data/raw/discovery/ar.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/co.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/co.csv",
+    "retrieved_at": "2026-12-02T02:59:19.733612+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1255771,
+    "sha256": "40d04c683ab2db1650d65e28aab8bfdad3152ada01b2d9462fe963abec7e7116",
+    "local_path": "data/raw/discovery/co.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/de.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/de.csv",
+    "retrieved_at": "2026-12-02T02:59:19.664235+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 33812,
+    "sha256": "170b65dd21a9d02c94e9ad801aaa52971f15d472c18655ee08b3b81bf107621a",
+    "local_path": "data/raw/discovery/de.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ia.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ia.csv",
+    "retrieved_at": "2026-12-02T02:59:20.084982+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1071983,
+    "sha256": "f2a60ab1486fba92ba05faf6b982356604f0c065517c1113137d51e1974423c4",
+    "local_path": "data/raw/discovery/ia.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/id.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/id.csv",
+    "retrieved_at": "2026-12-02T02:59:20.138921+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 637607,
+    "sha256": "0345cc3053e845a97c20a952a2d6ae572ff734ddfd058a5aad0ae03808da0457",
+    "local_path": "data/raw/discovery/id.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/il.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/il.csv",
+    "retrieved_at": "2026-12-02T02:59:19.794099+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1028,
+    "sha256": "fd6b3fb2ddbc8cf1a51d38a3d53c406972c8475d3729dcd4ff483fd076298315",
+    "local_path": "data/raw/discovery/il.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ks.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ks.csv",
+    "retrieved_at": "2026-12-02T02:59:19.966153+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 37488,
+    "sha256": "5579da45bd304e30e97de03fa0a284b64797db0041a64a38e6ae33ec165e7071",
+    "local_path": "data/raw/discovery/ks.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/la.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/la.csv",
+    "retrieved_at": "2026-12-02T02:59:20.194938+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1117744,
+    "sha256": "e83a5bc5417cb1be6907a9f295e448bca71986797887dde8216b1a734c09b491",
+    "local_path": "data/raw/discovery/la.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ma.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ma.csv",
+    "retrieved_at": "2026-12-02T02:59:20.204828+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1121,
+    "sha256": "be18cd1cc1fac3c05da6c578f1b6c44e6045c515f15803fdfd08b36391d995c2",
+    "local_path": "data/raw/discovery/ma.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/mi.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/mi.csv",
+    "retrieved_at": "2026-12-02T02:59:20.287032+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 82586,
+    "sha256": "2b2bcf319a5cce46beea36a3f89fd7383f7bab960b6d1242db6343cb36e5e335",
+    "local_path": "data/raw/discovery/mi.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/mn.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/mn.csv",
+    "retrieved_at": "2026-12-02T02:59:20.578602+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1857133,
+    "sha256": "170f02eebfc6d49afc60d27bbb206cf48371129483a77154e8a0a4d1dcbd27f3",
+    "local_path": "data/raw/discovery/mn.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nc.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nc.csv",
+    "retrieved_at": "2026-12-02T02:59:23.921100+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1309725,
+    "sha256": "7a9d873685f794629a0c9901ef604ce33b15a17d92be2949d04f5554967d87e5",
+    "local_path": "data/raw/discovery/nc.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nj.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nj.csv",
+    "retrieved_at": "2026-12-02T02:59:23.365451+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 273224,
+    "sha256": "f4afb49880fcaca526a5fa2715f1c8e7aea015595b3b2e09032b286694d43dfb",
+    "local_path": "data/raw/discovery/nj.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nm.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nm.csv",
+    "retrieved_at": "2026-12-02T02:59:23.635971+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 90628,
+    "sha256": "0472f3a08abf62f5c615cf4e34fdb47fe5bb5d92cbfd883b1e019fceae6c53af",
+    "local_path": "data/raw/discovery/nm.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ok.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ok.csv",
+    "retrieved_at": "2026-12-02T02:59:23.847038+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 42408,
+    "sha256": "398e51bbe88a305dba18665f6aa463c8182f4836f021748fdbc3c15fc2118c0f",
+    "local_path": "data/raw/discovery/ok.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ri.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ri.csv",
+    "retrieved_at": "2026-12-02T02:59:24.222476+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 1138767,
+    "sha256": "7e86e6f1cb30202365069ab5a382379f42bb97a29d01c681a7ce8fde7e895266",
+    "local_path": "data/raw/discovery/ri.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/sc.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/sc.csv",
+    "retrieved_at": "2026-12-02T02:59:24.214603+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 582626,
+    "sha256": "e81dc6a5771b555111ab038029dd8f5bb8c305713ca27ee8c5cdc8c7c1a1df3d",
+    "local_path": "data/raw/discovery/sc.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/sd.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/sd.csv",
+    "retrieved_at": "2026-12-02T02:59:24.185535+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 44323,
+    "sha256": "9a421b553bf755255d6d1f40d69b8ad5f1604018208920a70b11b4a750b0666a",
+    "local_path": "data/raw/discovery/sd.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/tx.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/tx.csv",
+    "retrieved_at": "2026-12-02T02:59:24.559723+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 3642509,
+    "sha256": "4b5b1071ea251aeaa6ad1433021a9f797c27e9cc5bd5a30a5ecf43418ccb1101",
+    "local_path": "data/raw/discovery/tx.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/va.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/va.csv",
+    "retrieved_at": "2026-12-02T02:59:24.393333+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 551731,
+    "sha256": "5e8ad0bb0f560aab010bfdb0c3aa80f73db2404189e955f3b9b45760c69a4899",
+    "local_path": "data/raw/discovery/va.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/wy.csv",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/wy.csv",
+    "retrieved_at": "2026-12-02T02:59:24.814659+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 590,
+    "sha256": "2e054119c721277ff69441061a0a612a7bcf566a9aff9313268cbc4bf4e238a0",
+    "local_path": "data/raw/discovery/wy.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
+    "final_url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
+    "retrieved_at": "2026-12-02T02:53:24.289455+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 1470652,
+    "sha256": "e25af587d37fb6acce6ff05124b85ff8c3f9a1f936328f555103ec0f65cd5d31",
+    "local_path": "data/raw/legislators_current.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://unitedstates.github.io/congress-legislators/legislators-historical.json",
+    "final_url": "https://unitedstates.github.io/congress-legislators/legislators-historical.json",
+    "retrieved_at": "2026-12-02T02:53:24.412592+00:00",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 13484000,
+    "sha256": "ed21f3d3362c957c980d330c43015e138a256fbe4a926bf192415c44c24f319f",
+    "local_path": "data/raw/legislators_historical.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=alabama-senate-election-winner-154",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:31.888136+00:00",
+    "content_type": "application/json",
+    "bytes": 58346,
+    "sha256": "0e63b6b6232c67ad58264526627c12e049c0d20e91e4c5e2a89492ed402f8c42",
+    "local_path": "data/raw/markets/alabama_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=77232568388576878990477542833081311975859328857370439688711702313039178600550&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:31.781442+00:00",
+    "content_type": "application/json",
+    "bytes": 39215,
+    "sha256": "2064c49ca0d435a88278294b91e414206617b1e0cf096fad8ef87798e383e79d",
+    "local_path": "data/raw/markets/alabama_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=alaska-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:31.796045+00:00",
+    "content_type": "application/json",
+    "bytes": 108749,
+    "sha256": "9780f126f917087538827b2ca533cc54969958971df591fbd606900f14c9a458",
+    "local_path": "data/raw/markets/alaska_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=72139607190315861034411702195742538105117960260100800877125381826122747504258&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:31.867716+00:00",
+    "content_type": "application/json",
+    "bytes": 38175,
+    "sha256": "a202660dd20d529019c3c5609f21cc08ca2fd6ece96915170cee481d24c775d0",
+    "local_path": "data/raw/markets/alaska_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=arkansas-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:31.911905+00:00",
+    "content_type": "application/json",
+    "bytes": 58262,
+    "sha256": "5041ec0b2ec433b2749df013f54552609c6764c246bce9face89b2ebc0b9ebf2",
+    "local_path": "data/raw/markets/arkansas_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=68370995073141964079913803663665941780115677360430806954011390499916208708512&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.233366+00:00",
+    "content_type": "application/json",
+    "bytes": 39184,
+    "sha256": "e34fc222d996f7554e93484635ddaba849effeb1510c7a57e3592375322d4a5d",
+    "local_path": "data/raw/markets/arkansas_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=colorado-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:31.993713+00:00",
+    "content_type": "application/json",
+    "bytes": 58238,
+    "sha256": "1bf1f402859232b2dbb0cfe206b8e6863a8a4320221155fb16170c3787f4b84c",
+    "local_path": "data/raw/markets/colorado_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=68194463917260305435439145066031544476540679280823247532132832363696000101185&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.126030+00:00",
+    "content_type": "application/json",
+    "bytes": 39192,
+    "sha256": "678addea9be6db21df32d8c639bf710fc5fc916bd4e9fa2668db31af7cb75aa6",
+    "local_path": "data/raw/markets/colorado_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=delaware-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.033763+00:00",
+    "content_type": "application/json",
+    "bytes": 58301,
+    "sha256": "46323bb72eab24414dc964209aaf9faf52ea97ab65b470ab5a57ea151f7708f3",
+    "local_path": "data/raw/markets/delaware_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=109467029375682717672947466588331781838347232688418556926634334189471462678711&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.233636+00:00",
+    "content_type": "application/json",
+    "bytes": 38342,
+    "sha256": "acd2db0573358751cdf0dd3e579a05bb3e7fb8a671a4551805ebb48c19cbd5c5",
+    "local_path": "data/raw/markets/delaware_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=florida-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.260745+00:00",
+    "content_type": "application/json",
+    "bytes": 59555,
+    "sha256": "ae5648fc0d24965178ec5907fb1e9b0d95698ad3bc138af01f1e9db47254d62d",
+    "local_path": "data/raw/markets/florida_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=109815773012907461372639157658293071578555374097742562684476865021743386609433&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.462174+00:00",
+    "content_type": "application/json",
+    "bytes": 37807,
+    "sha256": "175c128247b4d18085cf0b16cd5a4f781042150211da886f487e8e43465220b4",
+    "local_path": "data/raw/markets/florida_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=georgia-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.318841+00:00",
+    "content_type": "application/json",
+    "bytes": 58839,
+    "sha256": "4b6e2dcb319a0e49db4362d97e951da04ff77d7c9b2a1fa9cbb6ff24cb9450b2",
+    "local_path": "data/raw/markets/georgia_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=21024219148268989748704207701411444044468128261642675917026452687231462203167&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.539645+00:00",
+    "content_type": "application/json",
+    "bytes": 39137,
+    "sha256": "d073d0500c5f529954bfcc517ba6312bb17b93ba22a4204e34f4fa48af56a8ca",
+    "local_path": "data/raw/markets/georgia_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=idaho-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.371236+00:00",
+    "content_type": "application/json",
+    "bytes": 57750,
+    "sha256": "e1e03f1f5398395cbd78d65849864c1d22f0c3b76eb01506a18e14264a2ad223",
+    "local_path": "data/raw/markets/idaho_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=106941193163110167696426338043140728938381127310653153528096347878604033727123&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.539688+00:00",
+    "content_type": "application/json",
+    "bytes": 39606,
+    "sha256": "08840e37222e9259b0b0114167ecbc82d7906d879abd67947a15620d90ff406e",
+    "local_path": "data/raw/markets/idaho_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=illinois-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.462250+00:00",
+    "content_type": "application/json",
+    "bytes": 58363,
+    "sha256": "bb86f8e1c9159ca25baf7730d8bac1e3407d7012bb45c8ba6e44cfb79e201a0c",
+    "local_path": "data/raw/markets/illinois_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=3015477455071606958014729552697672689898195807324746948280693702257424620276&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.801097+00:00",
+    "content_type": "application/json",
+    "bytes": 38909,
+    "sha256": "e9c7cbea17581d6b47a957d5918f9b8ba84739d9882fd0ff70bb8bbe5d3cb51d",
+    "local_path": "data/raw/markets/illinois_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=iowa-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.593636+00:00",
+    "content_type": "application/json",
+    "bytes": 59294,
+    "sha256": "b8a9e35b1d7aa3e129469924377203491fc2f84281c1690090f05d409a2f03be",
+    "local_path": "data/raw/markets/iowa_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=90689690530039118737607894922148077480097700217322320781526913496162509181445&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.772504+00:00",
+    "content_type": "application/json",
+    "bytes": 37539,
+    "sha256": "43b2dc3dbeb4a2d72ee2117afe02b165bf1f4ed082326dc8fc92a63185fcac72",
+    "local_path": "data/raw/markets/iowa_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=kansas-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.631733+00:00",
+    "content_type": "application/json",
+    "bytes": 58344,
+    "sha256": "a3847c48979493b2a2a76b1120f3a6ecac712ccb1486bf6dc01944c611ac26f6",
+    "local_path": "data/raw/markets/kansas_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=75079868093228966915894372964099062660587490227046756021175661325867722540666&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.811808+00:00",
+    "content_type": "application/json",
+    "bytes": 38160,
+    "sha256": "b8769072ef19278e13a38404b3a49878f9cad6f996bfa0859d9f429e693af66e",
+    "local_path": "data/raw/markets/kansas_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=kentucky-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.801058+00:00",
+    "content_type": "application/json",
+    "bytes": 58314,
+    "sha256": "54b993b3a419371446e6866a551c3f9f6b0c9d34db5c60cb9e85f68454002da8",
+    "local_path": "data/raw/markets/kentucky_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=37649267567982889592011384409533519112993266261975620703097847510820818713285&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:32.959940+00:00",
+    "content_type": "application/json",
+    "bytes": 38959,
+    "sha256": "5038a1b49bca9dbd51eed24522e9976f6ba9e2a0761e0d78dfadfb17194d4076",
+    "local_path": "data/raw/markets/kentucky_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=louisiana-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.926320+00:00",
+    "content_type": "application/json",
+    "bytes": 59078,
+    "sha256": "fb17a6337fcde5409c6184c545bdcbf42b05ae62f12570903fa8d90c10fd7b5c",
+    "local_path": "data/raw/markets/louisiana_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=80536528552003281640741026890878925456783654983296822683495274364289350034456&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.048429+00:00",
+    "content_type": "application/json",
+    "bytes": 37741,
+    "sha256": "b7e1d8282089ac3446fd18487dcd3dc04a7bf12fcd84690cacb069dac23b7838",
+    "local_path": "data/raw/markets/louisiana_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=maine-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:32.901931+00:00",
+    "content_type": "application/json",
+    "bytes": 59368,
+    "sha256": "ef7b95d1fc960ac4f5f891e9ecf163a95370b95f455dd6fb73c2467e41e8d7e0",
+    "local_path": "data/raw/markets/maine_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=7589880081658059374445882095611024032084645048848237404312287942463647821549&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.087917+00:00",
+    "content_type": "application/json",
+    "bytes": 37755,
+    "sha256": "0f673fe14bfc70bff53fc4f8a42f5e20202440d3e715e07fd38a7a164ed5ed34",
+    "local_path": "data/raw/markets/maine_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=massachusetts-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.013765+00:00",
+    "content_type": "application/json",
+    "bytes": 58392,
+    "sha256": "85a712f13db14acf332888926590828dd63cb177a06668487775dc519613c2c1",
+    "local_path": "data/raw/markets/massachusetts_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=37806907368043161074949113436745462734936336037202698916361016094424427186209&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.135278+00:00",
+    "content_type": "application/json",
+    "bytes": 38773,
+    "sha256": "e7efccd0dedd4f42e720fe5ae2db09f939f2dfa465f0f563c07126a7e4182e77",
+    "local_path": "data/raw/markets/massachusetts_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=michigan-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.100393+00:00",
+    "content_type": "application/json",
+    "bytes": 60014,
+    "sha256": "0eed132daef4e19c430d0d7e17e04b862cd9defff48d317c5c34fcae5fc455e1",
+    "local_path": "data/raw/markets/michigan_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=71772627544132140586824126381855151743830987860593343955509593715269534710061&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.277571+00:00",
+    "content_type": "application/json",
+    "bytes": 37897,
+    "sha256": "0567d34114a6201394635ec61738d4a60b4666c5c8a22019b5b6722a246ebd50",
+    "local_path": "data/raw/markets/michigan_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=minnesota-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.172439+00:00",
+    "content_type": "application/json",
+    "bytes": 58654,
+    "sha256": "ac0066c2c304465acfe05c6ef53a455f4b549e74a9c567659c91e2631ee34405",
+    "local_path": "data/raw/markets/minnesota_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=5210147086444382339849101722545511095151948730486562412029285471203011774407&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.333789+00:00",
+    "content_type": "application/json",
+    "bytes": 38143,
+    "sha256": "53cf48f5a2cdc6ef2e9b5403b1f6acf3aec97ae92ef4c97d60e6778229653f46",
+    "local_path": "data/raw/markets/minnesota_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=mississippi-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.321953+00:00",
+    "content_type": "application/json",
+    "bytes": 59059,
+    "sha256": "9257c5ae343d97ff2dac40eeede222a49079d1eb25fa3e3bdfbf31db89f012b0",
+    "local_path": "data/raw/markets/mississippi_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=77001639760095266374534198365421436593389036687975321536722226607654949914567&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.492461+00:00",
+    "content_type": "application/json",
+    "bytes": 38106,
+    "sha256": "a83aea81b88869301a6109d3022ba01adeeeddfc1590f7f9eedf61c2d8dd8eb8",
+    "local_path": "data/raw/markets/mississippi_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=montana-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.368685+00:00",
+    "content_type": "application/json",
+    "bytes": 58025,
+    "sha256": "151c8bcc82c28d27048f00b5b99aa8546bc2f18f56df6af2d46b63427742f82e",
+    "local_path": "data/raw/markets/montana_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=88799262678230165893255813616837100962595819984760588859765042402182443138810&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.500855+00:00",
+    "content_type": "application/json",
+    "bytes": 39554,
+    "sha256": "54c6c66219a5ab556a2960e5fb4e7b0d59ac7a3d0dc0bad218376f5f8347a505",
+    "local_path": "data/raw/markets/montana_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=nebraska-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.420308+00:00",
+    "content_type": "application/json",
+    "bytes": 59448,
+    "sha256": "2b99cf86b1094a09a0a1370001d2e99f079290d185e90153c250e9ec0f2e840e",
+    "local_path": "data/raw/markets/nebraska_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=55269299240433422758148290868724152324629587438760275683104577693660207425448&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.567855+00:00",
+    "content_type": "application/json",
+    "bytes": 39606,
+    "sha256": "548746991a1263f7715ca134d2cf5f5cf3ea1dbcf0a046b8b4468f023ad05748",
+    "local_path": "data/raw/markets/nebraska_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=new-hampshire-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.559750+00:00",
+    "content_type": "application/json",
+    "bytes": 59574,
+    "sha256": "24458533cc100c30548ebde85b32685d550c83adac1b25732f75bba2f43be4b0",
+    "local_path": "data/raw/markets/new-hampshire_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=82410058691149830741200014405570918770267839390767234397030380747995715352939&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.803700+00:00",
+    "content_type": "application/json",
+    "bytes": 37848,
+    "sha256": "c4a4b0fa56671ed813f632e2a63593c25bac6e808c722de9bbe5cf7bb00b608b",
+    "local_path": "data/raw/markets/new-hampshire_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=new-jersey-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.630688+00:00",
+    "content_type": "application/json",
+    "bytes": 58521,
+    "sha256": "f8c90fbdb16cc9eaa30fd4e5fff0067bb89876954b5ebc7ac0e48675e68bc49c",
+    "local_path": "data/raw/markets/new-jersey_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=57191420250913616150846676905047388827581537310894242160546701872955141155912&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.803734+00:00",
+    "content_type": "application/json",
+    "bytes": 38664,
+    "sha256": "1de0676a06bf4f93e66d3fc9ebceadfe2073f47e6e3f7fd9545aecd72b2aacbe",
+    "local_path": "data/raw/markets/new-jersey_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=new-mexico-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.653485+00:00",
+    "content_type": "application/json",
+    "bytes": 58331,
+    "sha256": "4fb2c4fbcb45c88ff6ee42c6f37a3ec8702e679c3a692c80316d7ed7043ecb36",
+    "local_path": "data/raw/markets/new-mexico_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=86827974851753312617441915824618617861250657564707166327567168877893121374182&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:33.813926+00:00",
+    "content_type": "application/json",
+    "bytes": 38712,
+    "sha256": "babedf2d6787748fd78133b348deb89426ca715fdc35b3b11b24987f73875425",
+    "local_path": "data/raw/markets/new-mexico_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=north-carolina-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.821895+00:00",
+    "content_type": "application/json",
+    "bytes": 59427,
+    "sha256": "15b6d373d352c4ed053c1cdad8125683900e3c60519e9ec7b0a6dba85fcbd7e9",
+    "local_path": "data/raw/markets/north-carolina_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=107151098936186723859677628536733880558851060002514795735761427447010628440047&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.034583+00:00",
+    "content_type": "application/json",
+    "bytes": 38498,
+    "sha256": "22869fad7914416bc72fbf3ebf4d84a458eeaefebbaabb80debd560c64028271",
+    "local_path": "data/raw/markets/north-carolina_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=ohio-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.900936+00:00",
+    "content_type": "application/json",
+    "bytes": 60673,
+    "sha256": "6b5008cef01bc7c674f0c253fe49f5153606396a1b7bc5d6d4ca3c80221d15cf",
+    "local_path": "data/raw/markets/ohio_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=83018072688154066292491996133599479395547801317505487833443670253228061205312&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.014685+00:00",
+    "content_type": "application/json",
+    "bytes": 37735,
+    "sha256": "83ec61e91f02236d9021e52f22fdaa48166a9179311d3aa107337e758221625f",
+    "local_path": "data/raw/markets/ohio_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=oklahoma-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:33.909788+00:00",
+    "content_type": "application/json",
+    "bytes": 58235,
+    "sha256": "4352220441cce7b81e163d76a622dbf3cc90523a18822dc89d0f5b6e5fd99183",
+    "local_path": "data/raw/markets/oklahoma_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=112281295057865404870041957222562306206517476142557838682690649172966968734671&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.130987+00:00",
+    "content_type": "application/json",
+    "bytes": 38612,
+    "sha256": "a6a90416dadf8076d2bd442baa25bfd46095ac719e114fc4bc01332ba532636c",
+    "local_path": "data/raw/markets/oklahoma_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=oregon-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.043669+00:00",
+    "content_type": "application/json",
+    "bytes": 58052,
+    "sha256": "652ddddd26a2c6ce6a39fefccf85716d2e6eab5dfd720d4c6b5ba9ae5879cb29",
+    "local_path": "data/raw/markets/oregon_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=2092757373218904768373533040846280132805161861393140519418262456097465213332&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.231431+00:00",
+    "content_type": "application/json",
+    "bytes": 38203,
+    "sha256": "7b3b835e4bc5c570ba84535a2bd592a6bb531d02ae3ff20dbc0fb7045ac01ff6",
+    "local_path": "data/raw/markets/oregon_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=rhode-island-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.162326+00:00",
+    "content_type": "application/json",
+    "bytes": 58500,
+    "sha256": "fe42795f8fb9c67ab23fb321ef7ee481e20fba2e7ce4ceac1c4b25e7af108c62",
+    "local_path": "data/raw/markets/rhode-island_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=77004273724753899183699441849597881417275931290950171679615354396048734034984&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.326386+00:00",
+    "content_type": "application/json",
+    "bytes": 38478,
+    "sha256": "77603eeaac378ecbac4c397f7e55b7358078794c520c4c603cb31807e0340a98",
+    "local_path": "data/raw/markets/rhode-island_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=south-carolina-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.217109+00:00",
+    "content_type": "application/json",
+    "bytes": 59651,
+    "sha256": "4341944aa6005f1c7ed2d19d7578db78eb1d3962df1442b1d64f05436fa8fc5a",
+    "local_path": "data/raw/markets/south-carolina_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=30718966535311015751929217398361750334834655110246828806892843311659716192347&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.386698+00:00",
+    "content_type": "application/json",
+    "bytes": 37647,
+    "sha256": "8ee369f15f07c637317e019a586d1303302bf155bfae980257fabc9f86e5cd0d",
+    "local_path": "data/raw/markets/south-carolina_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=south-dakota-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.417506+00:00",
+    "content_type": "application/json",
+    "bytes": 58525,
+    "sha256": "7cc74314d815b76caf4b3b2f242abc4d9a8e39625b0cd24719779776ddb48a56",
+    "local_path": "data/raw/markets/south-dakota_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=67967023811721834738685695249992484419619114809767608640505747182577663027691&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.530368+00:00",
+    "content_type": "application/json",
+    "bytes": 39606,
+    "sha256": "4268d748e98953ab5a3fce8bf8d05583d045fbeb5c888e06d97538a899a00892",
+    "local_path": "data/raw/markets/south-dakota_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=tennessee-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.411280+00:00",
+    "content_type": "application/json",
+    "bytes": 58289,
+    "sha256": "470dbc128b57766b56abec30956e6929cb4d6151a1523ffc702db73ef007eb81",
+    "local_path": "data/raw/markets/tennessee_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=109770398277480657132311708823042764648778271467537669934185093015733099277755&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.614193+00:00",
+    "content_type": "application/json",
+    "bytes": 38827,
+    "sha256": "ea7d57ce4ea988683cb26c7256ce238c7a74f0f96d3feb4e43df1d847ed6b168",
+    "local_path": "data/raw/markets/tennessee_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=texas-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.512466+00:00",
+    "content_type": "application/json",
+    "bytes": 59708,
+    "sha256": "cf93679bd2e77e9078482a0c3d5e1d5a4cf566bb4d7bed5cd0d2a21acfb9b1c7",
+    "local_path": "data/raw/markets/texas_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=15290572385458522370285732869432740297199321382471116558439914335588167718663&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.648024+00:00",
+    "content_type": "application/json",
+    "bytes": 38113,
+    "sha256": "17179ee60e8cc6ab5d8ac8b1dfd3172470b00622e0d880c5c58b228267a9b4e8",
+    "local_path": "data/raw/markets/texas_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=virginia-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.605925+00:00",
+    "content_type": "application/json",
+    "bytes": 58184,
+    "sha256": "a028592aed2496d47db8abb4181a3ea6854fbb22f374623b5308b386d29c3aa9",
+    "local_path": "data/raw/markets/virginia_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=103672405579571940023321290271521195736672061427193452636021280058761450574865&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.756300+00:00",
+    "content_type": "application/json",
+    "bytes": 38600,
+    "sha256": "427fe60fdaffe0ac1167dfff1ff974f679316b96ca9e365ded83e07af7c7b83d",
+    "local_path": "data/raw/markets/virginia_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=west-virginia-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.694513+00:00",
+    "content_type": "application/json",
+    "bytes": 58622,
+    "sha256": "1016d0b6b222e2e61143307ebe341f4cf8359f508c28066da3b65a41aef53e69",
+    "local_path": "data/raw/markets/west-virginia_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=110692470670299760609405767524469998656804613573367102042492015567399413436772&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.850762+00:00",
+    "content_type": "application/json",
+    "bytes": 38877,
+    "sha256": "92db6f122ac7c6a7cc02869f2440018fab99a0ed76f8b02d21ce9c72ea55ef19",
+    "local_path": "data/raw/markets/west-virginia_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://gamma-api.polymarket.com/events?slug=wyoming-senate-election-winner",
+    "final_url": "https://gamma-api.polymarket.com/events",
+    "retrieved_at": "2026-12-02T02:58:34.734368+00:00",
+    "content_type": "application/json",
+    "bytes": 58102,
+    "sha256": "cd8cea5eab11aac91aac37ecde3f9066ce954d59be05f0bc3f18f5de1033aa4f",
+    "local_path": "data/raw/markets/wyoming_event.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://clob.polymarket.com/prices-history?market=49797779751182114244550178900838522175054943127409025738411962628574218037267&startTs=1793030400&endTs=1793116800&fidelity=1",
+    "final_url": "https://clob.polymarket.com/prices-history",
+    "retrieved_at": "2026-12-02T02:58:34.872323+00:00",
+    "content_type": "application/json",
+    "bytes": 39096,
+    "sha256": "d306c2f182f5156d0a5d392c4892876e5d46105d80a839c3e2df2705168bfc9c",
+    "local_path": "data/raw/markets/wyoming_history.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+    "final_url": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+    "retrieved_at": "2026-12-02T03:01:36.420339+00:00",
+    "content_type": "application/pdf",
+    "bytes": 5280081,
+    "sha256": "d256dc456d30698722642dbfcaf6acf819528eb4bbd7d54982453bf850579c79",
+    "local_path": "data/raw/official/al.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://arkansas.tally-enr.com/",
+    "final_url": "https://arkansas.tally-enr.com/",
+    "retrieved_at": "2026-12-02T03:07:00.659437+00:00",
+    "content_type": "text/html",
+    "bytes": 559,
+    "sha256": "49476d34a17974d389170e708b4094d1cb353a482256a007151b903da1a8e00b",
+    "local_path": "data/raw/official/ar.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.enr.clarityelections.com/CO/127407/387511/reports/detailxml.zip",
+    "final_url": "https://results.enr.clarityelections.com/CO/127407/387511/reports/detailxml.zip",
+    "retrieved_at": "2026-12-02T03:08:34.263981+00:00",
+    "content_type": "application/zip",
+    "bytes": 62089,
+    "sha256": "2b9ab4c5a66204503a182a186a9ef1d60173b07739116ec57fbc2d91086ebc31",
+    "local_path": "data/raw/official/co_detailxml.zip",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.enr.clarityelections.com/CO/127407/387511/json/en/summary.json",
+    "final_url": "https://results.enr.clarityelections.com/CO/127407/387511/json/en/summary.json",
+    "retrieved_at": "2026-12-02T03:08:34.209804+00:00",
+    "content_type": "application/json",
+    "bytes": 25076,
+    "sha256": "fd5cb0fd231de112633830a8e600aa1bf8d5d6f2469472f77fbb4bf322725db8",
+    "local_path": "data/raw/official/co_summary_versioned.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.enr.clarityelections.com/CO/127407/current_ver.txt",
+    "final_url": "https://results.enr.clarityelections.com/CO/127407/current_ver.txt",
+    "retrieved_at": "2026-12-02T03:07:00.326256+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 6,
+    "sha256": "3e2b69e4f0235fc930612deee3c9a5cbf799c74c2599308c9a6c7542dcd9dc3f",
+    "local_path": "data/raw/official/co_version.txt",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json",
+    "final_url": "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json",
+    "retrieved_at": "2026-12-02T03:01:32.241384+00:00",
+    "content_type": "application/json",
+    "bytes": 65002,
+    "sha256": "367f31e3cefd073544cf75ac51a6d1525e3c11b3fdf72218f6c635da6e9f48f0",
+    "local_path": "data/raw/official/de.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.fec.gov/resources/cms-content/documents/2010senate.pdf",
+    "final_url": "https://www.fec.gov/resources/cms-content/documents/2010senate.pdf",
+    "retrieved_at": "2026-12-02T03:22:22.456075+00:00",
+    "content_type": "application/pdf",
+    "bytes": 424984,
+    "sha256": "3ddaf6844c75469d782347adedb64c4f59ed22cf96cab48c4351697355b51631",
+    "local_path": "data/raw/official/fec2010senate.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf",
+    "final_url": "https://www.fec.gov/resources/cms-content/documents/federalelections2018.pdf",
+    "retrieved_at": "2026-12-02T03:22:21.871082+00:00",
+    "content_type": "application/pdf",
+    "bytes": 5713334,
+    "sha256": "6d7b65418458f40cb4d301f04034e79a6938344097c6d28ec418d676af757ab2",
+    "local_path": "data/raw/official/fec2018.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.fec.gov/documents/4227/federalelections2020.pdf",
+    "final_url": "https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf",
+    "retrieved_at": "2026-12-02T03:22:22.073989+00:00",
+    "content_type": "application/pdf",
+    "bytes": 12531393,
+    "sha256": "e4e6d5efd911ff02bffffb47180d05278f98a07655bd390d078904f545d12836",
+    "local_path": "data/raw/official/fec2020.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://electionresults.iowa.gov/IA/127077/387428/reports/summary.zip",
+    "final_url": "https://electionresults.iowa.gov/IA/127077/387428/reports/summary.zip",
+    "retrieved_at": "2026-12-02T03:08:34.229796+00:00",
+    "content_type": "application/zip",
+    "bytes": 14395,
+    "sha256": "bc019d69384c582ff4d42772af6aaec3622ddb437bc3dd48ea8ee9a7a2eb5bb5",
+    "local_path": "data/raw/official/ia_summary.zip",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.enr.clarityelections.com/IA/127077/387428/json/en/summary.json",
+    "final_url": "https://results.enr.clarityelections.com/IA/127077/387428/json/en/summary.json",
+    "retrieved_at": "2026-12-02T03:08:34.249490+00:00",
+    "content_type": "application/json",
+    "bytes": 235293,
+    "sha256": "118fc6521025dda6c6c0dcb4d664faf560d93c0396a64ebee303556cc1732a01",
+    "local_path": "data/raw/official/ia_summary_versioned.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.enr.clarityelections.com/IA/127077/current_ver.txt",
+    "final_url": "https://results.enr.clarityelections.com/IA/127077/current_ver.txt",
+    "retrieved_at": "2026-12-02T03:07:00.354064+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 6,
+    "sha256": "3821bae092d03ec8a9973cc48518979e48fe8b805bb7cae02dfb0d7bb69efa5b",
+    "local_path": "data/raw/official/ia_version.txt",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "final_url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "retrieved_at": "2026-12-02T03:07:00.548914+00:00",
+    "content_type": "application/pdf",
+    "bytes": 81325,
+    "sha256": "6cffb7f75c94fa090a0680c4ac1c324177542488c190d9bae9a19c558f674b5b",
+    "local_path": "data/raw/official/ks.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://elect.ky.gov/results/2020-2029/Pages/2026.aspx",
+    "final_url": "https://elect.ky.gov/results/2020-2029/Pages/2026.aspx",
+    "retrieved_at": "2026-12-02T03:01:36.108483+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 117329,
+    "sha256": "a63202c1918f13f39bb13533dce271bea0def7f85848a8a18a5235b96bd9f13a",
+    "local_path": "data/raw/official/ky.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://electionstats.state.ma.us/elections/view/173531/",
+    "final_url": "https://electionstats.state.ma.us/elections/view/173531/",
+    "retrieved_at": "2026-12-02T03:01:32.351994+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 252658,
+    "sha256": "0e870f09581a4b1abc464f56c0b4bb9516f98a1eb00f446b67a85d7d39baaf19",
+    "local_path": "data/raw/official/ma.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.michigan.gov/sos/elections/election-results-and-data",
+    "final_url": "https://www.michigan.gov/sos/elections/election-results-and-data",
+    "retrieved_at": "2026-12-02T03:01:33.152382+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 424881,
+    "sha256": "ab155cfd14a8bd17a4602966b299aabaf272eb63f2cbffacb7ca13355420ab51",
+    "local_path": "data/raw/official/mi.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2022GeneralElection.pdf",
+    "final_url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2022GeneralElection.pdf",
+    "retrieved_at": "2026-12-02T03:22:21.799473+00:00",
+    "content_type": "application/pdf",
+    "bytes": 1011661,
+    "sha256": "8133de190a5237a0b2190d2955246e6a8dbcbc06bf8414086a94387e341eb776",
+    "local_path": "data/raw/official/mo2022.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.sos.ms.gov/elections-voting/election-results",
+    "final_url": "https://www.sos.ms.gov/elections-voting/election-results",
+    "retrieved_at": "2026-12-02T03:01:35.859899+00:00",
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 182007,
+    "sha256": "34b0bac6e06cda94305c380991b11f71ede16728195d89f28ce0c0e5c2869d58",
+    "local_path": "data/raw/official/ms.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf",
+    "retrieved_at": "2026-12-02T03:21:24.013241+00:00",
+    "retrieval_method": "official page browser download; copied unchanged",
+    "bytes": 622930,
+    "sha256": "769b811e08e2fff7073b1bf59d2e0efcad196bf238fa2211cfe391c5bb24e49c",
+    "local_path": "data/raw/official/ms.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sos.ms.gov/elections/electionresults_aspx/elections_results_2026_general.aspx",
+    "final_url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_general.aspx",
+    "retrieved_at": "2026-12-02T03:14:27.121188+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 493,
+    "sha256": "a25b651f508407a6c54ffe0c11b68d4b3750b76cf7f3113287db98b5d65de609",
+    "local_path": "data/raw/official/ms_iframe.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass%28da3adaf606ca4192b8d335998841e8e5%29.pdf",
+    "final_url": "https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass%28da3adaf606ca4192b8d335998841e8e5%29.pdf",
+    "retrieved_at": "2026-12-02T03:07:01.342054+00:00",
+    "content_type": "application/pdf",
+    "bytes": 258137,
+    "sha256": "38df9892b8fc1903b6dc0a155c65847f01b94c4c2a878055af61f1d33d166188",
+    "local_path": "data/raw/official/mt.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-us-senator-summary.xlsx",
+    "retrieved_at": "2026-12-02T03:21:24.011541+00:00",
+    "retrieval_method": "official page browser download; copied unchanged",
+    "bytes": 10962,
+    "sha256": "76a2c1fa69239c16733aff2ef54f66b606a0842a8eaaa10e863a0a640c66c409",
+    "local_path": "data/raw/official/nh.xlsx",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.nj.gov/state/elections/election-information-2026.shtml",
+    "final_url": "https://www.nj.gov/state/elections/election-information-2026.shtml",
+    "retrieved_at": "2026-12-02T03:01:33.477726+00:00",
+    "content_type": "text/html",
+    "bytes": 87461,
+    "sha256": "29765039476e269699eb9a4b5397ea41daf80cbc4323c033976a5c60f85b9c0a",
+    "local_path": "data/raw/official/nj.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY",
+    "final_url": "https://electionresults.sos.nm.gov/resultsSW.aspx",
+    "retrieved_at": "2026-12-02T03:07:00.669932+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 83686,
+    "sha256": "797daffff6c5c4e6b4a2c84b0d3b49b4039b5892f895715c85042074f800d7e1",
+    "local_path": "data/raw/official/nm_federal.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.oregonvotes.gov/resultsSW.aspx?map=CTY&type=FED",
+    "final_url": "https://results.oregonvotes.gov/resultsSW.aspx",
+    "retrieved_at": "2026-12-02T03:07:01.093108+00:00",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 103579,
+    "sha256": "8b45cdd2d20521157d00058f953942e4eb5b2a35fc8055c20eb4a167f025f5a3",
+    "local_path": "data/raw/official/or_federal.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json",
+    "final_url": "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json",
+    "retrieved_at": "2026-12-02T03:08:34.371532+00:00",
+    "content_type": "application/json",
+    "bytes": 148367,
+    "sha256": "77cc4a21ff8b86f21ff033da300751a3d89ce337f1e1fc23e43f857a2e25158f",
+    "local_path": "data/raw/official/sc_summary_versioned.json",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://www.enr-scvotes.org/SC/127300/current_ver.txt",
+    "final_url": "https://www.enr-scvotes.org/SC/127300/current_ver.txt",
+    "retrieved_at": "2026-12-02T03:07:00.333462+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 6,
+    "sha256": "7db0372ff06ecdb2a8385e644ee8826256d8c3630803301fcf06a49905c2ee79",
+    "local_path": "data/raw/official/sc_version.txt",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
+    "final_url": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
+    "retrieved_at": "2026-12-02T03:01:36.351063+00:00",
+    "content_type": "application/pdf",
+    "bytes": 1639370,
+    "sha256": "9406805cb88883ce9b39aaf71cc266343419326a32cc9c7f4e2e67cba7a43855",
+    "local_path": "data/raw/official/sd.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf",
+    "retrieved_at": "2026-12-02T03:21:24.012230+00:00",
+    "retrieval_method": "official page browser download; copied unchanged",
+    "bytes": 758020,
+    "sha256": "7cc4eb68d91285b15ffe090a083c86ddf7dc14065fdb007a332fc722f522012d",
+    "local_path": "data/raw/official/tn.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://results.vote.wa.gov/results/20241105/us-senator.html",
+    "final_url": "https://results.vote.wa.gov/results/20241105/us-senator.html",
+    "retrieved_at": "2026-12-02T03:22:23.340660+00:00",
+    "content_type": "text/html",
+    "bytes": 12177,
+    "sha256": "7cb09aaafaee61a34eedbb7357bca5b77dab3fdd49cdb8bbbd30b7837ac8d7f4",
+    "local_path": "data/raw/official/wa2024.html",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Election_Results.pdf",
+    "final_url": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Election_Results.pdf",
+    "retrieved_at": "2026-12-02T03:01:39.270388+00:00",
+    "content_type": "application/pdf",
+    "bytes": 3604153,
+    "sha256": "16b14a97332c0face48fbbb656f8827d80e0bf429f5438ea419a6ef3cd3c2916",
+    "local_path": "data/raw/official/wy.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.pdf",
+    "final_url": "https://sos.wyo.gov/Elections/Docs/2020/2020_General_Election_Candidates.pdf",
+    "retrieved_at": "2026-12-02T03:01:37.955376+00:00",
+    "content_type": "application/pdf",
+    "bytes": 204256,
+    "sha256": "0d108d3a54fec474ce7d835da6991f90f8e67202bb16b5b847b1dc0ff75b8835",
+    "local_path": "data/raw/official/wy2020.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+    "final_url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+    "retrieved_at": "2026-12-02T02:54:27.113217+00:00",
+    "content_type": "application/pdf",
+    "bytes": 257879,
+    "sha256": "f90c39a1f0f966403baaa7382373946cc95c8d088bac102ea65a6c386c77c939",
+    "local_path": "data/raw/official_nc_2026.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf",
+    "final_url": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf",
+    "retrieved_at": "2026-12-02T02:54:27.412469+00:00",
+    "content_type": "application/pdf",
+    "bytes": 3513508,
+    "sha256": "d49c903df29c226d32f4237f366448a604ff1bb181b387b1803ada92b08b10b8",
+    "local_path": "data/raw/official_ne_2026.pdf",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13887042?format=original",
+    "final_url": "https://dvn-cloud-iqss.s3.amazonaws.com/10.7910/DVN/42MVDX/19e17cf541e-b26c7275c4d6",
+    "retrieved_at": "2026-12-02T02:53:24.573500+00:00",
+    "content_type": "text/comma-separated-values",
+    "bytes": 514108,
+    "sha256": "9936410a6dd4ecc8be7fe202c6dff5b5f8fee59d88f35ab542ed12879941dcb7",
+    "local_path": "data/raw/president.csv",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/README.md",
+    "final_url": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/README.md",
+    "retrieved_at": "2026-12-02T02:55:16.824323+00:00",
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 6433,
+    "sha256": "444bdc3da608c2e57f1c5471b22a3f893f1f05faca6cc335a76b650ab9947d3d",
+    "local_path": "data/raw/results_discovery_readme.md",
+    "cache_hash_matches": true
+  },
+  {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/13887039?format=original",
+    "final_url": "https://dvn-cloud-iqss.s3.amazonaws.com/10.7910/DVN/PEJ5QU/19e17cc9bc2-05615a632744.orig",
+    "retrieved_at": "2026-12-02T02:53:24.688603+00:00",
+    "content_type": "text/comma-separated-values",
+    "bytes": 530501,
+    "sha256": "6f745db1b4a0026ad837e74428f9ed6f3f77fa51eb6f858b58ebdbc186fdb3bd",
+    "local_path": "data/raw/senate.tsv",
+    "cache_hash_matches": true
+  }
+]

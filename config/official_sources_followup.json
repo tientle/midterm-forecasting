@@ -1,0 +1,13 @@
+{
+  "official/co_version.txt": "https://results.enr.clarityelections.com/CO/127407/current_ver.txt",
+  "official/ia_version.txt": "https://results.enr.clarityelections.com/IA/127077/current_ver.txt",
+  "official/sc_version.txt": "https://www.enr-scvotes.org/SC/127300/current_ver.txt",
+  "official/ks.pdf": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+  "official/nm_federal.html": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY",
+  "official/or_federal.html": "https://results.oregonvotes.gov/resultsSW.aspx?map=CTY&type=FED",
+  "official/ar.html": "https://arkansas.tally-enr.com/",
+  "official/mi_results.html": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+  "official/tn_results.html": "https://sos.tn.gov/elections/results/2026",
+  "official/wv.html": "https://results.enr.clarityelections.com/WV/127320/",
+  "official/mt.pdf": "https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass%28da3adaf606ca4192b8d335998841e8e5%29.pdf"
+}

@@ -1,0 +1,7 @@
+{
+  "bls_states_sa.txt": "https://download.bls.gov/pub/time.series/la/la.data.3.AllStatesS",
+  "bls_2026.txt": "https://www.bls.gov/news.release/archives/laus_10202026.txt",
+  "bls_2026.pdf": "https://www.bls.gov/news.release/archives/laus_10202026.pdf",
+  "fred_states.csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ALUR,ARUR,COUR,DEUR&cosd=2009-01-01&coed=2026-09-30",
+  "results_discovery_readme.md": "https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/README.md"
+}
