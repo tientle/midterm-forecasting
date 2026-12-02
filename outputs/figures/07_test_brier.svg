@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="566.748438pt" height="236.001656pt" viewBox="0 0 566.748438 236.001656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T04:37:46.572251</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 236.001656 
+L 566.748438 236.001656 
+L 566.748438 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 88.382344 172.881937 
+L 547.302344 172.881937 
+L 547.302344 32.229937 
+L 88.382344 32.229937 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 88.382344 38.62321 
+L 471.996652 38.62321 
+L 471.996652 66.202034 
+L 88.382344 66.202034 
+z
+" clip-path="url(#pebfc54d964)" style="fill: #9ca3af"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 88.382344 88.766526 
+L 406.210834 88.766526 
+L 406.210834 116.345349 
+L 88.382344 116.345349 
+z
+" clip-path="url(#pebfc54d964)" style="fill: #35689a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 88.382344 138.909841 
+L 246.730004 138.909841 
+L 246.730004 166.488665 
+L 88.382344 166.488665 
+z
+" clip-path="url(#pebfc54d964)" style="fill: #258276"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="88.382344" y="184.740219" transform="rotate(-0 88.382344 184.740219)">0.00</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="180.166344" y="184.740219" transform="rotate(-0 180.166344 184.740219)">0.05</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="271.950344" y="184.740219" transform="rotate(-0 271.950344 184.740219)">0.10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="363.734344" y="184.740219" transform="rotate(-0 363.734344 184.740219)">0.15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="455.518344" y="184.740219" transform="rotate(-0 455.518344 184.740219)">0.20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="547.302344" y="184.740219" transform="rotate(-0 547.302344 184.740219)">0.25</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="317.842344" y="199.386156" transform="rotate(-0 317.842344 199.386156)">Brier score (lower is better)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="84.882344" y="56.591763" transform="rotate(-0 84.882344 56.591763)">Partisan lean</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="84.882344" y="106.735078" transform="rotate(-0 84.882344 106.735078)">Fundamentals</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="84.882344" y="156.878394" transform="rotate(-0 84.882344 156.878394)">Polymarket</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="481.175052" y="55.447934" transform="rotate(-0 481.175052 55.447934)">0.2090</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="415.389234" y="105.59125" transform="rotate(-0 415.389234 105.59125)">0.1731</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="255.908404" y="155.734566" transform="rotate(-0 255.908404 155.734566)">0.0863</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="88.382344" y="17.229937" transform="rotate(-0 88.382344 17.229937)">Polymarket had the lowest probability error</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="18.372344" y="226.929937" transform="rotate(-0 18.372344 226.929937)">27 eligible races. Scores are conditional on repository outcome labels.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pebfc54d964">
+   <rect x="88.382344" y="32.229937" width="458.92" height="140.652"/>
+  </clipPath>
+ </defs>
+</svg>
