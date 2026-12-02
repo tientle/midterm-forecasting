@@ -1,0 +1,10 @@
+{
+  "config/modeling_plan.json": "cec161a19a5349652a40d7333ccb0cd53822fc039e2126488fcb4158174bdee9",
+  "config/research_design.json": "b5c4fb7abc1134fdf713461e78319e10b21947c85422e6624188bbd92b9f2ec3",
+  "config/test_cohort_2026.json": "ccbb79e6dffb5f4e93df22dad12e3a52d751a729ca71c08c4434daaabb01e35b",
+  "outputs/models/frozen_model_specification.json": "2f95af1909e892d4916e3a065ec37d0237d7b7559472a7eb0794b6251da50873",
+  "outputs/predictions/senate_2026_probabilities.csv": "d34065a1e2686081363a2760eab0b5afbdd25fbccc89d3813d141d80f519a056",
+  "data/processed/features.csv": "795ff1411a44e3e816e763d3d51811cd37711a903130c24d9b7816c7a08d0967",
+  "data/processed/market_audit.csv": "1ae3a69c3320039f34b4e98fa3088af9dbcbfe53fbac51426f93961678751651",
+  "data/processed/race_exclusions.csv": "66fe8cc5304c44108f0a8db4e32b366deba8515688e50c4462e7bc56c44b10ac"
+}

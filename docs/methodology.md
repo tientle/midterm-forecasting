@@ -6,7 +6,7 @@ The research question is: Could a simple statistical model using state-level pol
 
 The unit is a regularly scheduled, statewide U.S. Senate general election in an even year from 2010 through 2026. A race must have exactly one Democratic and one Republican general-election nominee or, in a top-two system, one candidate identifying with each party. Fusion ballot lines for the same person are combined. Named write-ins do not become additional major-party nominees merely because the source gives them a party label. Third-party opposition is allowed. The target is 1 if the Democratic candidate wins and 0 if any other candidate wins; independent caucus membership never changes that target.
 
-All special elections are excluded, including same-day special and regular contests for the same seat. This avoids seat-history and appointment complications within the limited timeline. All Georgia general elections are excluded because their majority/runoff system can require a later decisive election. Louisiana's jungle general elections during 2011–2024 are excluded. Its 2010 party-primary general is eligible: the earlier blanket exclusion was corrected before any model fit, using the FEC 2010 Senate record (page 11). Louisiana 2026 is included because its Senate election uses party primaries followed by a plurality general election; a *primary* runoff does not make an otherwise compatible November general election ineligible. Regular Mississippi federal general elections also use plurality, unlike its special elections. [Louisiana Secretary of State election information](https://www.sos.la.gov/elections-voting/how-candidates-are-elected) describes the new Senate system; its 2026 U.S. House exception is outside this study.
+All special elections are excluded, including same-day special and regular contests for the same seat. This avoids seat-history and appointment complications within the limited timeline. All Georgia general elections are excluded because their majority/runoff system can require a later decisive election. Louisiana's jungle general elections during 2011–2024 are excluded. Its 2010 party-primary general is eligible: the earlier blanket exclusion was corrected before any model fit, using the FEC 2010 Senate record (page 11). Louisiana 2026 is included because its Senate election uses party primaries followed by a plurality general election; a _primary_ runoff does not make an otherwise compatible November general election ineligible. Regular Mississippi federal general elections also use plurality, unlike its special elections. [Louisiana Secretary of State election information](https://www.sos.la.gov/elections-voting/how-candidates-are-elected) describes the new Senate system; its 2026 U.S. House exception is outside this study.
 
 Maine races from 2018 and Alaska races from 2022 are excluded because they use ranked-choice voting. This rule applies even if a particular winner cleared 50% in the first count. Earlier plurality races in those states remain eligible when the other rules hold. California and Washington top-two general elections can be included if they present exactly one Democrat and one Republican; same-party contests are excluded. [Maine ranked-choice information](https://www.maine.gov/sos/elections-voting/election-results-data/election-results-2018) and [Alaska voting information](https://www.elections.alaska.gov/rcv/) provide the system context.
 
@@ -24,21 +24,21 @@ Five eligible historical races carry MEDSL unofficial flags: West Virginia 2018,
 
 ## Feature definitions and publication timing
 
-| Feature | Definition and unit | Information available at forecast time |
-|---|---|---|
-| Previous presidential Democratic two-party margin | `100 × (D − R) / (D + R)`, percentage points, from the most recent presidential election strictly before the Senate election year | Prior election's result; concurrent presidential returns are excluded |
-| Democratic incumbent running | 1 when the senator serving this seat at the cutoff is a Democrat and appears in the general election; otherwise 0 | Serving officeholder, party affiliation and general-election candidacy |
-| Republican incumbent running | Same rule for a Republican incumbent | Same timing; both incumbent indicators cannot be 1 |
-| President's party | `president_democrat=1` for a Democratic sitting president; 0 for a Republican | Sitting president on cutoff date, never president-elect |
-| Midterm status | 1 for a midterm congressional cycle; 0 for a presidential election cycle | Fixed election calendar |
-| State unemployment rate change | Seasonally adjusted September unemployment rate minus September of the preceding year, percentage points | Both values taken from the same archived October BLS release issued before the cutoff |
-| Candidate interaction | `president_democrat × is_midterm` | Derived from the two pre-election indicators; usefulness remains untested |
+| Feature                                           | Definition and unit                                                                                                               | Information available at forecast time                                                |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Previous presidential Democratic two-party margin | `100 × (D − R) / (D + R)`, percentage points, from the most recent presidential election strictly before the Senate election year | Prior election's result; concurrent presidential returns are excluded                 |
+| Democratic incumbent running                      | 1 when the senator serving this seat at the cutoff is a Democrat and appears in the general election; otherwise 0                 | Serving officeholder, party affiliation and general-election candidacy                |
+| Republican incumbent running                      | Same rule for a Republican incumbent                                                                                              | Same timing; both incumbent indicators cannot be 1                                    |
+| President's party                                 | `president_democrat=1` for a Democratic sitting president; 0 for a Republican                                                     | Sitting president on cutoff date, never president-elect                               |
+| Midterm status                                    | 1 for a midterm congressional cycle; 0 for a presidential election cycle                                                          | Fixed election calendar                                                               |
+| State unemployment rate change                    | Seasonally adjusted September unemployment rate minus September of the preceding year, percentage points                          | Both values taken from the same archived October BLS release issued before the cutoff |
+| Candidate interaction                             | `president_democrat × is_midterm`                                                                                                 | Derived from the two pre-election indicators; usefulness remains untested             |
 
 Incumbency is matched by state, Senate class, term dates covering the cutoff and candidate surname using the [Congress legislators roster](https://github.com/unitedstates/congress-legislators). Both indicators equal 0 for an open seat, a retired/defeated incumbent absent from the general ballot, or an independent incumbent. An appointed incumbent running counts by serving party. A Republican serving incumbent running as a write-in can still trigger the Republican-incumbent indicator. Names, Bioguide identifiers and term boundaries are retained for inspection.
 
 The roster is a retrospective compilation, not an archived pre-cutoff roster. Candidate participation is reconstructed from historical general-election records and 2026 market labels, reconciled with available official returns. The code's name check is a screening check, not proof of an archived nomination list. A complete race-by-race pre-cutoff nomination-publication log has not been assembled. This remaining provenance limitation must accompany claims of a strictly real-time backtest; do not describe every input as independently archived at its historical cutoff.
 
-The archived BLS release dates are October 22 2010; October 19 2012; October 21 2014; October 21 2016; October 19 2018; October 20 2020; October 21 2022; October 22 2024; and October 20 2026. Each is before its cutoff. All nine releases contain all 50 states and the current/prior September rates. The historical comparator is the prior-year rate as revised *by that release*, not a rate revised after the forecast. [The 2026 BLS release](https://www.bls.gov/news.release/archives/laus_10202026.htm) illustrates the source. Web-retrieved table excerpts are preserved because direct BLS downloads returned 403. Their line references and hashes permit extraction checks. Release-day hours are unnecessary for eligibility because every release precedes the cutoff by several days.
+The archived BLS release dates are October 22 2010; October 19 2012; October 21 2014; October 21 2016; October 19 2018; October 20 2020; October 21 2022; October 22 2024; and October 20 2026. Each is before its cutoff. All nine releases contain all 50 states and the current/prior September rates. The historical comparator is the prior-year rate as revised _by that release_, not a rate revised after the forecast. [The 2026 BLS release](https://www.bls.gov/news.release/archives/laus_10202026.htm) illustrates the source. Web-retrieved table excerpts are preserved because direct BLS downloads returned 403. Their line references and hashes permit extraction checks. Release-day hours are unnecessary for eligibility because every release precedes the cutoff by several days.
 
 ACS education is omitted. The feasibility probe encountered a missing-key response, and consistent release timing adds work. In particular, the 2025 ACS release falls after the 2026 cutoff, so simply joining the latest ACS year would leak information. Same-seat Senate margins, income growth, county data and hybrid forecasts remain out of scope.
 
@@ -65,3 +65,25 @@ Training cycles are 2010–2020, validation cycles 2022–2024, and the untouche
 The approved Model A is now an unpenalized logistic regression using previous presidential margin, replacing the earlier proposed unfitted vote-share proxy. Model B uses all six approved features with L2 regularization; Model C adds president-party × midterm with both main effects retained. The pre-fit plan fixes C=1 for B/C and uses no hyperparameter search. Continuous variables are standardized on 2010–2020 only; binary variables remain 0/1. The training scaler is retained even when coefficients are refit on 2010–2024. See `historical_analysis.md` and `config/modeling_plan.json` for completed validation and selection.
 
 Primary evaluation is mean Brier score, `mean((p − y)^2)`, calculated on the same 27 eligible races for every method after final outcomes are available. Repeated states and shared national cycles reduce effective independent information: there are six training cycles, two validation cycles and one test cycle. Report that limitation and avoid treating 267 rows as 267 independent national election environments. Findings will generalize to the stated eligible subset, not every Senate election.
+
+## Supplemental Outcome Verification
+
+**Review date:** December 1, 2026
+
+Because state certification schedules vary, requiring formal certification for every race would delay evaluation beyond the project timeline. The evaluation therefore adopts the following outcome hierarchy:
+
+1. Existing verified official state election results.
+2. Provisional official state results corroborated by an Associated Press race call.
+3. Associated Press race calls where official statewide results could not be retrieved.
+
+This approach is appropriate because the prediction target is binary (whether the Democratic candidate won), rather than the exact vote count or vote share.
+
+Of the 27 eligible races, 17 have existing final outcome labels, seven have provisional official results requiring independent corroboration, and three require supplemental outcome labels.
+
+The supplemental outcomes are stored separately in `data/manual/ap_2026_outcomes.csv`. AP-called outcomes are not represented as formally certified state results.
+
+This methodological revision was made before calculating 2026 test performance. The frozen model, forecast cutoff, market probabilities and eligible race cohort remain unchanged.
+
+**Source:** Associated Press, “Calling control of Congress in the 2026 midterm elections,” November 5, 2026, updated November 18, 2026.
+
+https://www.ap.org/the-definitive-source/behind-the-news/calling-control-of-congress-in-the-2026-midterm-elections/
