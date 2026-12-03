@@ -40,11 +40,11 @@ New downloads alone do not reproduce an old web snapshot. Preserve `outputs/sour
 
 Training uses 182 eligible 2010–2020 races; validation uses 59 races from 2022/2024. The pre-model consistency audit restored Louisiana 2010 because it used a party-primary general election; the original blanket exclusion was incorrect. All 27 existing 2026 feature rows remain unchanged and hash-checked. The complete inventory reconciles to 315 contests, 47 exclusions and 268 eligible rows.
 
-| Specification | Validation Brier | Log loss | Accuracy |
-|---|---:|---:|---:|
-| A: Lean-only logistic | 0.05583 | 0.20570 | 93.22% |
-| B: Six features, L2 C=1 | **0.04956** | **0.17074** | 91.53% |
-| C: B plus interaction | 0.05492 | 0.18388 | **94.92%** |
+| Specification           | Validation Brier |    Log loss |   Accuracy |
+| ----------------------- | ---------------: | ----------: | ---------: |
+| A: Lean-only logistic   |          0.05583 |     0.20570 |     93.22% |
+| B: Six features, L2 C=1 |      **0.04956** | **0.17074** |     91.53% |
+| C: B plus interaction   |          0.05492 |     0.18388 | **94.92%** |
 
 B is selected on the primary probability score; C worsens Brier in both validation years. B's gain over A is concentrated in 2022 and reverses in 2024. This is limited two-cycle evidence, not a significance result or a finding about Polymarket. There was no hyperparameter search. The baseline is now fitted logistic regression, replacing the earlier proposed unfitted presidential-share proxy.
 
@@ -65,5 +65,3 @@ See `outputs/audit/` for eligibility/timing checks, `outputs/eda/` for historica
 - `data/processed/unemployment.csv`: 450 state-year records from nine pre-election BLS vintages.
 - `data/manual/`: reviewed official totals, nominal candidate list, party corrections, historical outcome checks and BLS captures.
 - `outputs/`: machine-readable audit and validation results.
-
-The earlier feasibility notes are dated evidence, not the current specification. See `docs/ai_usage.md` for the academic AI-assistance log. No credentials or API keys are required for this build.
